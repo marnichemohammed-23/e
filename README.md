@@ -6,11 +6,11 @@ agences, signalement anti-fraude, mode sécurité).
 
 ## Équipe
 
+- MARNICHE Mouhammed
 - AMROUCI Khaled Yacine
 - MESIOUGHI Achref Nassim
-- MARNICHE Mouhammed
 - MENDJEL Majdi Iyade
-- Encadreur : Dr. HAMISSI Sabra
+- Encadreur : mdm. HAMISSI Sabra
 
 ## Stack
 
