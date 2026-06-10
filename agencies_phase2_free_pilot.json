@@ -1,0 +1,613 @@
+[
+  {
+    "id": "ag_free_pilot_001",
+    "wilaya": "Alger",
+    "nom": "All Ways Travel",
+    "adresse_complete": "212 Bois des Cars II, Dely Ibrahim, Alger, Algerie",
+    "telephone": null,
+    "site_web": null,
+    "email": null,
+    "gps": {
+      "latitude": null,
+      "longitude": null
+    },
+    "nombre_avis_google": null,
+    "note_moyenne_google": null,
+    "lien_google_maps": null,
+    "lien_openstreetmap": null,
+    "agence_certifiee": null,
+    "prix_estime_services_dzd": {
+      "constitution_dossier": null,
+      "demande_visa": null,
+      "recherche_logement": null,
+      "assurance_maladie": null
+    },
+    "source_name": "Pages Jaunes DZ / PagesMaghreb / Voyage-DZ + Nominatim",
+    "source_url": "https://www.pagesjaunes-dz.com/Companies/detail/428e1817e8793512fe9a6cfdf20d979b/all-ways-travel",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "gps",
+        "telephone",
+        "site_web",
+        "email",
+        "nombre_avis_google",
+        "note_moyenne_google",
+        "agence_certifiee",
+        "prix_estime_services_dzd"
+      ],
+      "note": "Mode gratuit sans API Google Places; plusieurs champs ne sont pas publiquement exposes."
+    }
+  },
+  {
+    "id": "ag_free_pilot_002",
+    "wilaya": "Alger",
+    "nom": "Mili Voyages Algerie",
+    "adresse_complete": "16 Rue Didouche Mourad, Alger Centre, Alger, Algerie",
+    "telephone": null,
+    "site_web": null,
+    "email": null,
+    "gps": {
+      "latitude": 36.7635141,
+      "longitude": 3.047068
+    },
+    "nombre_avis_google": null,
+    "note_moyenne_google": null,
+    "lien_google_maps": null,
+    "lien_openstreetmap": "https://www.openstreetmap.org/?mlat=36.7635141&mlon=3.047068#map=16/36.7635141/3.047068",
+    "agence_certifiee": null,
+    "prix_estime_services_dzd": {
+      "constitution_dossier": null,
+      "demande_visa": null,
+      "recherche_logement": null,
+      "assurance_maladie": null
+    },
+    "source_name": "Pages Jaunes DZ / PagesMaghreb / Voyage-DZ + Nominatim",
+    "source_url": "https://www.pagesjaunes-dz.com/Companies/detail/f3633408adc4dc477955b2eca4c4c9af/mili-voyages-algerie",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "telephone",
+        "site_web",
+        "email",
+        "nombre_avis_google",
+        "note_moyenne_google",
+        "agence_certifiee",
+        "prix_estime_services_dzd"
+      ],
+      "note": "Mode gratuit sans API Google Places; plusieurs champs ne sont pas publiquement exposes."
+    }
+  },
+  {
+    "id": "ag_free_pilot_003",
+    "wilaya": "Alger",
+    "nom": "Najah Travel Agency",
+    "adresse_complete": "Cite 416 logements AADL, Les Eucalyptus, Alger, Algerie",
+    "telephone": null,
+    "site_web": null,
+    "email": null,
+    "gps": {
+      "latitude": null,
+      "longitude": null
+    },
+    "nombre_avis_google": null,
+    "note_moyenne_google": null,
+    "lien_google_maps": null,
+    "lien_openstreetmap": null,
+    "agence_certifiee": null,
+    "prix_estime_services_dzd": {
+      "constitution_dossier": null,
+      "demande_visa": null,
+      "recherche_logement": null,
+      "assurance_maladie": null
+    },
+    "source_name": "Pages Jaunes DZ / PagesMaghreb / Voyage-DZ + Nominatim",
+    "source_url": "https://pagesjaunes-dz.com/Companies/detail/9c2e9e7eaffffd9a35a9f6112689705e/najah-travel-agency",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "gps",
+        "telephone",
+        "site_web",
+        "email",
+        "nombre_avis_google",
+        "note_moyenne_google",
+        "agence_certifiee",
+        "prix_estime_services_dzd"
+      ],
+      "note": "Mode gratuit sans API Google Places; plusieurs champs ne sont pas publiquement exposes."
+    }
+  },
+  {
+    "id": "ag_free_pilot_004",
+    "wilaya": "Oran",
+    "nom": "Oran Voyages",
+    "adresse_complete": "10 Rue Mimoun Abdessalam, Oran, Algerie",
+    "telephone": null,
+    "site_web": null,
+    "email": null,
+    "gps": {
+      "latitude": null,
+      "longitude": null
+    },
+    "nombre_avis_google": null,
+    "note_moyenne_google": null,
+    "lien_google_maps": null,
+    "lien_openstreetmap": null,
+    "agence_certifiee": null,
+    "prix_estime_services_dzd": {
+      "constitution_dossier": null,
+      "demande_visa": null,
+      "recherche_logement": null,
+      "assurance_maladie": null
+    },
+    "source_name": "Pages Jaunes DZ / PagesMaghreb / Voyage-DZ + Nominatim",
+    "source_url": "https://www.pagesjaunes-dz.com/Companies/detail/cfae31c0ae24e669e92ed186beb97a6a/oran-voyages",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "gps",
+        "telephone",
+        "site_web",
+        "email",
+        "nombre_avis_google",
+        "note_moyenne_google",
+        "agence_certifiee",
+        "prix_estime_services_dzd"
+      ],
+      "note": "Mode gratuit sans API Google Places; plusieurs champs ne sont pas publiquement exposes."
+    }
+  },
+  {
+    "id": "ag_free_pilot_005",
+    "wilaya": "Oran",
+    "nom": "Azur Voyages",
+    "adresse_complete": "64 Rue Hamamouche Abed, Oran, Algerie",
+    "telephone": null,
+    "site_web": null,
+    "email": null,
+    "gps": {
+      "latitude": null,
+      "longitude": null
+    },
+    "nombre_avis_google": null,
+    "note_moyenne_google": null,
+    "lien_google_maps": null,
+    "lien_openstreetmap": null,
+    "agence_certifiee": null,
+    "prix_estime_services_dzd": {
+      "constitution_dossier": null,
+      "demande_visa": null,
+      "recherche_logement": null,
+      "assurance_maladie": null
+    },
+    "source_name": "Pages Jaunes DZ / PagesMaghreb / Voyage-DZ + Nominatim",
+    "source_url": "https://www.pagesjaunes-dz.com/Companies/detail/e2db9854743a9d06e5758a875566c031/azur-voyages",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "gps",
+        "telephone",
+        "site_web",
+        "email",
+        "nombre_avis_google",
+        "note_moyenne_google",
+        "agence_certifiee",
+        "prix_estime_services_dzd"
+      ],
+      "note": "Mode gratuit sans API Google Places; plusieurs champs ne sont pas publiquement exposes."
+    }
+  },
+  {
+    "id": "ag_free_pilot_006",
+    "wilaya": "Oran",
+    "nom": "TVA Touring Voyages Algerie",
+    "adresse_complete": "24 Rue Mohamed Boudiaf, Oran, Algerie",
+    "telephone": null,
+    "site_web": null,
+    "email": null,
+    "gps": {
+      "latitude": 35.6984988,
+      "longitude": -0.6340124
+    },
+    "nombre_avis_google": null,
+    "note_moyenne_google": null,
+    "lien_google_maps": null,
+    "lien_openstreetmap": "https://www.openstreetmap.org/?mlat=35.6984988&mlon=-0.6340124#map=16/35.6984988/-0.6340124",
+    "agence_certifiee": null,
+    "prix_estime_services_dzd": {
+      "constitution_dossier": null,
+      "demande_visa": null,
+      "recherche_logement": null,
+      "assurance_maladie": null
+    },
+    "source_name": "Pages Jaunes DZ / PagesMaghreb / Voyage-DZ + Nominatim",
+    "source_url": "https://www.pagesjaunes-dz.com/index.php?zone_quoi=TOURING+VOYAGE+A",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "telephone",
+        "site_web",
+        "email",
+        "nombre_avis_google",
+        "note_moyenne_google",
+        "agence_certifiee",
+        "prix_estime_services_dzd"
+      ],
+      "note": "Mode gratuit sans API Google Places; plusieurs champs ne sont pas publiquement exposes."
+    }
+  },
+  {
+    "id": "ag_free_pilot_007",
+    "wilaya": "Constantine",
+    "nom": "Lotus Travel",
+    "adresse_complete": "Cite Ali Mendjeli, Constantine, Algerie",
+    "telephone": null,
+    "site_web": null,
+    "email": null,
+    "gps": {
+      "latitude": 36.2574057,
+      "longitude": 6.6104601
+    },
+    "nombre_avis_google": null,
+    "note_moyenne_google": null,
+    "lien_google_maps": null,
+    "lien_openstreetmap": "https://www.openstreetmap.org/?mlat=36.2574057&mlon=6.6104601#map=16/36.2574057/6.6104601",
+    "agence_certifiee": null,
+    "prix_estime_services_dzd": {
+      "constitution_dossier": null,
+      "demande_visa": null,
+      "recherche_logement": null,
+      "assurance_maladie": null
+    },
+    "source_name": "Pages Jaunes DZ / PagesMaghreb / Voyage-DZ + Nominatim",
+    "source_url": "https://www.pagesjaunes-dz.com/Companies/detail/32b70cbf3db8cc547c5b10ac5a1430a1/lotus-travel",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "telephone",
+        "site_web",
+        "email",
+        "nombre_avis_google",
+        "note_moyenne_google",
+        "agence_certifiee",
+        "prix_estime_services_dzd"
+      ],
+      "note": "Mode gratuit sans API Google Places; plusieurs champs ne sont pas publiquement exposes."
+    }
+  },
+  {
+    "id": "ag_free_pilot_008",
+    "wilaya": "Constantine",
+    "nom": "Alfa Tour",
+    "adresse_complete": "4 Rue Merzoug Abdelhamid, Constantine, Algerie",
+    "telephone": null,
+    "site_web": null,
+    "email": null,
+    "gps": {
+      "latitude": null,
+      "longitude": null
+    },
+    "nombre_avis_google": null,
+    "note_moyenne_google": null,
+    "lien_google_maps": null,
+    "lien_openstreetmap": null,
+    "agence_certifiee": null,
+    "prix_estime_services_dzd": {
+      "constitution_dossier": null,
+      "demande_visa": null,
+      "recherche_logement": null,
+      "assurance_maladie": null
+    },
+    "source_name": "Pages Jaunes DZ / PagesMaghreb / Voyage-DZ + Nominatim",
+    "source_url": "http://voyage-dz.com/constantine.html",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "gps",
+        "telephone",
+        "site_web",
+        "email",
+        "nombre_avis_google",
+        "note_moyenne_google",
+        "agence_certifiee",
+        "prix_estime_services_dzd"
+      ],
+      "note": "Mode gratuit sans API Google Places; plusieurs champs ne sont pas publiquement exposes."
+    }
+  },
+  {
+    "id": "ag_free_pilot_009",
+    "wilaya": "Constantine",
+    "nom": "Bridge Travel",
+    "adresse_complete": "Cite Merabet Khoudir BT1, Constantine, Algerie",
+    "telephone": null,
+    "site_web": null,
+    "email": null,
+    "gps": {
+      "latitude": null,
+      "longitude": null
+    },
+    "nombre_avis_google": null,
+    "note_moyenne_google": null,
+    "lien_google_maps": null,
+    "lien_openstreetmap": null,
+    "agence_certifiee": null,
+    "prix_estime_services_dzd": {
+      "constitution_dossier": null,
+      "demande_visa": null,
+      "recherche_logement": null,
+      "assurance_maladie": null
+    },
+    "source_name": "Pages Jaunes DZ / PagesMaghreb / Voyage-DZ + Nominatim",
+    "source_url": "http://voyage-dz.com/constantine.html",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "gps",
+        "telephone",
+        "site_web",
+        "email",
+        "nombre_avis_google",
+        "note_moyenne_google",
+        "agence_certifiee",
+        "prix_estime_services_dzd"
+      ],
+      "note": "Mode gratuit sans API Google Places; plusieurs champs ne sont pas publiquement exposes."
+    }
+  },
+  {
+    "id": "ag_free_pilot_010",
+    "wilaya": "Annaba",
+    "nom": "La Bonoise Voyages",
+    "adresse_complete": "Rue Ibn Khaldoun n17, Annaba, Algerie",
+    "telephone": null,
+    "site_web": null,
+    "email": null,
+    "gps": {
+      "latitude": null,
+      "longitude": null
+    },
+    "nombre_avis_google": null,
+    "note_moyenne_google": null,
+    "lien_google_maps": null,
+    "lien_openstreetmap": null,
+    "agence_certifiee": null,
+    "prix_estime_services_dzd": {
+      "constitution_dossier": null,
+      "demande_visa": null,
+      "recherche_logement": null,
+      "assurance_maladie": null
+    },
+    "source_name": "Pages Jaunes DZ / PagesMaghreb / Voyage-DZ + Nominatim",
+    "source_url": "https://www.pagesjaunes-dz.com/Companies/detail/a997cf1c36a311b07fecfa375c7ab8ac/la-bonoise-voyages",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "gps",
+        "telephone",
+        "site_web",
+        "email",
+        "nombre_avis_google",
+        "note_moyenne_google",
+        "agence_certifiee",
+        "prix_estime_services_dzd"
+      ],
+      "note": "Mode gratuit sans API Google Places; plusieurs champs ne sont pas publiquement exposes."
+    }
+  },
+  {
+    "id": "ag_free_pilot_011",
+    "wilaya": "Annaba",
+    "nom": "Hyppone Tours",
+    "adresse_complete": "Centre d affaires Mediterraneen CAM, Annaba, Algerie",
+    "telephone": null,
+    "site_web": null,
+    "email": null,
+    "gps": {
+      "latitude": null,
+      "longitude": null
+    },
+    "nombre_avis_google": null,
+    "note_moyenne_google": null,
+    "lien_google_maps": null,
+    "lien_openstreetmap": null,
+    "agence_certifiee": null,
+    "prix_estime_services_dzd": {
+      "constitution_dossier": null,
+      "demande_visa": null,
+      "recherche_logement": null,
+      "assurance_maladie": null
+    },
+    "source_name": "Pages Jaunes DZ / PagesMaghreb / Voyage-DZ + Nominatim",
+    "source_url": "https://www.pagesjaunes-dz.com/Companies?page=1&zone_ou=&zone_qui=&zone_quoi=Voyages",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "gps",
+        "telephone",
+        "site_web",
+        "email",
+        "nombre_avis_google",
+        "note_moyenne_google",
+        "agence_certifiee",
+        "prix_estime_services_dzd"
+      ],
+      "note": "Mode gratuit sans API Google Places; plusieurs champs ne sont pas publiquement exposes."
+    }
+  },
+  {
+    "id": "ag_free_pilot_012",
+    "wilaya": "Annaba",
+    "nom": "Lyes Tours",
+    "adresse_complete": "Annaba, Algerie",
+    "telephone": null,
+    "site_web": null,
+    "email": null,
+    "gps": {
+      "latitude": 36.8982165,
+      "longitude": 7.7549272
+    },
+    "nombre_avis_google": null,
+    "note_moyenne_google": null,
+    "lien_google_maps": null,
+    "lien_openstreetmap": "https://www.openstreetmap.org/?mlat=36.8982165&mlon=7.7549272#map=16/36.8982165/7.7549272",
+    "agence_certifiee": null,
+    "prix_estime_services_dzd": {
+      "constitution_dossier": null,
+      "demande_visa": null,
+      "recherche_logement": null,
+      "assurance_maladie": null
+    },
+    "source_name": "Pages Jaunes DZ / PagesMaghreb / Voyage-DZ + Nominatim",
+    "source_url": "https://www.pagesmaghreb.com/entreprise/lyes-tours-171887/annaba-5/algerie",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "telephone",
+        "site_web",
+        "email",
+        "nombre_avis_google",
+        "note_moyenne_google",
+        "agence_certifiee",
+        "prix_estime_services_dzd"
+      ],
+      "note": "Mode gratuit sans API Google Places; plusieurs champs ne sont pas publiquement exposes."
+    }
+  },
+  {
+    "id": "ag_free_pilot_013",
+    "wilaya": "Setif",
+    "nom": "Agence Zoghbi Voyages",
+    "adresse_complete": "Boulevard des Entrepreneurs, Setif, Algerie",
+    "telephone": null,
+    "site_web": null,
+    "email": null,
+    "gps": {
+      "latitude": null,
+      "longitude": null
+    },
+    "nombre_avis_google": null,
+    "note_moyenne_google": null,
+    "lien_google_maps": null,
+    "lien_openstreetmap": null,
+    "agence_certifiee": null,
+    "prix_estime_services_dzd": {
+      "constitution_dossier": null,
+      "demande_visa": null,
+      "recherche_logement": null,
+      "assurance_maladie": null
+    },
+    "source_name": "Pages Jaunes DZ / PagesMaghreb / Voyage-DZ + Nominatim",
+    "source_url": "https://www.pagesjaunes-dz.com/Companies/detail/1d5e5caf9967e1e78c82cb7ef63f0e40/agence-zoghbi-voyages",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "gps",
+        "telephone",
+        "site_web",
+        "email",
+        "nombre_avis_google",
+        "note_moyenne_google",
+        "agence_certifiee",
+        "prix_estime_services_dzd"
+      ],
+      "note": "Mode gratuit sans API Google Places; plusieurs champs ne sont pas publiquement exposes."
+    }
+  },
+  {
+    "id": "ag_free_pilot_014",
+    "wilaya": "Setif",
+    "nom": "Costa Voyages",
+    "adresse_complete": "10 Rue Rekhaif Ali, Setif, Algerie",
+    "telephone": null,
+    "site_web": null,
+    "email": null,
+    "gps": {
+      "latitude": null,
+      "longitude": null
+    },
+    "nombre_avis_google": null,
+    "note_moyenne_google": null,
+    "lien_google_maps": null,
+    "lien_openstreetmap": null,
+    "agence_certifiee": null,
+    "prix_estime_services_dzd": {
+      "constitution_dossier": null,
+      "demande_visa": null,
+      "recherche_logement": null,
+      "assurance_maladie": null
+    },
+    "source_name": "Pages Jaunes DZ / PagesMaghreb / Voyage-DZ + Nominatim",
+    "source_url": "https://www.pagesjaunes-dz.com/Companies/detail/9f53e3b12dfa5dfb235155b484f551c9/costa-voyages",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "gps",
+        "telephone",
+        "site_web",
+        "email",
+        "nombre_avis_google",
+        "note_moyenne_google",
+        "agence_certifiee",
+        "prix_estime_services_dzd"
+      ],
+      "note": "Mode gratuit sans API Google Places; plusieurs champs ne sont pas publiquement exposes."
+    }
+  },
+  {
+    "id": "ag_free_pilot_015",
+    "wilaya": "Setif",
+    "nom": "Anissa Tours",
+    "adresse_complete": "5 Rue Freres Hebbeche, Setif, Algerie",
+    "telephone": null,
+    "site_web": null,
+    "email": null,
+    "gps": {
+      "latitude": null,
+      "longitude": null
+    },
+    "nombre_avis_google": null,
+    "note_moyenne_google": null,
+    "lien_google_maps": null,
+    "lien_openstreetmap": null,
+    "agence_certifiee": null,
+    "prix_estime_services_dzd": {
+      "constitution_dossier": null,
+      "demande_visa": null,
+      "recherche_logement": null,
+      "assurance_maladie": null
+    },
+    "source_name": "Pages Jaunes DZ / PagesMaghreb / Voyage-DZ + Nominatim",
+    "source_url": "https://www.pagesjaunes-dz.com/Companies/detail/598e5f90c19a8a358922e7d7f9f9e726/anissa-tours",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "gps",
+        "telephone",
+        "site_web",
+        "email",
+        "nombre_avis_google",
+        "note_moyenne_google",
+        "agence_certifiee",
+        "prix_estime_services_dzd"
+      ],
+      "note": "Mode gratuit sans API Google Places; plusieurs champs ne sont pas publiquement exposes."
+    }
+  }
+]

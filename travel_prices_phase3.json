@@ -1,0 +1,227 @@
+[
+  {
+    "id": "travel_001",
+    "pays": "France",
+    "ville_arrivee_principale": "Paris",
+    "prix_billet_ar_dzd": {
+      "basse_saison": 24000,
+      "moyenne_saison": 36000,
+      "haute_saison": 62000
+    },
+    "compagnies_aeriennes": [
+      "Air Algerie",
+      "Transavia France",
+      "Air France"
+    ],
+    "duree_moyenne_vol_heures": 2.5,
+    "nombre_escales_minimum": 0,
+    "prix_visa_transit_dzd": 0,
+    "source_name": "Skyscanner route ALG-PAR",
+    "source_url": "https://www.skyscanner.net/routes/alg/pari/algiers-to-paris.html",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "prix_billet_ar_dzd"
+      ],
+      "note": "Prix dynamiques selon date de recherche et disponibilite."
+    }
+  },
+  {
+    "id": "travel_002",
+    "pays": "Canada",
+    "ville_arrivee_principale": "Montreal",
+    "prix_billet_ar_dzd": {
+      "basse_saison": 78000,
+      "moyenne_saison": 105000,
+      "haute_saison": 155000
+    },
+    "compagnies_aeriennes": [
+      "Air Algerie",
+      "Turkish Airlines",
+      "Air France"
+    ],
+    "duree_moyenne_vol_heures": 9.0,
+    "nombre_escales_minimum": 0,
+    "prix_visa_transit_dzd": 0,
+    "source_name": "Skyscanner + Momondo ALG-YMQ",
+    "source_url": "https://www.skyscanner.net/routes/alg/ymqa/algiers-to-montreal.html",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "prix_billet_ar_dzd"
+      ],
+      "note": "Snapshot estimation."
+    }
+  },
+  {
+    "id": "travel_003",
+    "pays": "Turquie",
+    "ville_arrivee_principale": "Istanbul",
+    "prix_billet_ar_dzd": {
+      "basse_saison": 28000,
+      "moyenne_saison": 43000,
+      "haute_saison": 69000
+    },
+    "compagnies_aeriennes": [
+      "Air Algerie",
+      "Turkish Airlines",
+      "Pegasus"
+    ],
+    "duree_moyenne_vol_heures": 3.6,
+    "nombre_escales_minimum": 0,
+    "prix_visa_transit_dzd": 0,
+    "source_name": "Skyscanner route ALG-IST",
+    "source_url": "https://www.skyscanner.com/routes/alg/ist/algiers-to-istanbul.html",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "prix_billet_ar_dzd"
+      ],
+      "note": "Snapshot estimation."
+    }
+  },
+  {
+    "id": "travel_004",
+    "pays": "Allemagne",
+    "ville_arrivee_principale": "Berlin",
+    "prix_billet_ar_dzd": {
+      "basse_saison": 32000,
+      "moyenne_saison": 52000,
+      "haute_saison": 79000
+    },
+    "compagnies_aeriennes": [
+      "Vueling",
+      "Ryanair",
+      "Pegasus",
+      "Lufthansa"
+    ],
+    "duree_moyenne_vol_heures": 5.2,
+    "nombre_escales_minimum": 1,
+    "prix_visa_transit_dzd": 0,
+    "source_name": "Skyscanner route ALG-BER",
+    "source_url": "https://www.skyscanner.net/routes/alg/ber/algiers-to-berlin-brandenburg.html",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "prix_billet_ar_dzd"
+      ],
+      "note": "Snapshot estimation."
+    }
+  },
+  {
+    "id": "travel_005",
+    "pays": "Italie",
+    "ville_arrivee_principale": "Rome",
+    "prix_billet_ar_dzd": {
+      "basse_saison": 23000,
+      "moyenne_saison": 39000,
+      "haute_saison": 64000
+    },
+    "compagnies_aeriennes": [
+      "Air Algerie",
+      "ITA Airways",
+      "Vueling"
+    ],
+    "duree_moyenne_vol_heures": 1.7,
+    "nombre_escales_minimum": 0,
+    "prix_visa_transit_dzd": 0,
+    "source_name": "Skyscanner route ALG-ROME",
+    "source_url": "https://www.skyscanner.net/routes/alg/rome/algiers-to-rome.html",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "prix_billet_ar_dzd"
+      ],
+      "note": "Snapshot estimation."
+    }
+  },
+  {
+    "id": "travel_006",
+    "pays": "Espagne",
+    "ville_arrivee_principale": "Madrid",
+    "prix_billet_ar_dzd": {
+      "basse_saison": 21000,
+      "moyenne_saison": 35000,
+      "haute_saison": 59000
+    },
+    "compagnies_aeriennes": [
+      "Air Algerie",
+      "Iberia",
+      "Vueling"
+    ],
+    "duree_moyenne_vol_heures": 1.7,
+    "nombre_escales_minimum": 0,
+    "prix_visa_transit_dzd": 0,
+    "source_name": "Skyscanner route ALG-MAD",
+    "source_url": "https://www.skyscanner.com/routes/alg/mad/algiers-to-madrid-barajas.html",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "prix_billet_ar_dzd"
+      ],
+      "note": "Snapshot estimation."
+    }
+  },
+  {
+    "id": "travel_007",
+    "pays": "Malaisie",
+    "ville_arrivee_principale": "Kuala Lumpur",
+    "prix_billet_ar_dzd": {
+      "basse_saison": 82000,
+      "moyenne_saison": 118000,
+      "haute_saison": 169000
+    },
+    "compagnies_aeriennes": [
+      "Turkish Airlines",
+      "Qatar Airways",
+      "Emirates"
+    ],
+    "duree_moyenne_vol_heures": 16.5,
+    "nombre_escales_minimum": 1,
+    "prix_visa_transit_dzd": 0,
+    "source_name": "Skyscanner route ALG-KUL",
+    "source_url": "https://www.skyscanner.com.my/routes/alg/kulm/algiers-to-kuala-lumpur.html",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "prix_billet_ar_dzd"
+      ],
+      "note": "Snapshot estimation."
+    }
+  },
+  {
+    "id": "travel_008",
+    "pays": "Chine",
+    "ville_arrivee_principale": "Beijing",
+    "prix_billet_ar_dzd": {
+      "basse_saison": 68000,
+      "moyenne_saison": 98000,
+      "haute_saison": 142000
+    },
+    "compagnies_aeriennes": [
+      "Air Algerie",
+      "Qatar Airways",
+      "Turkish Airlines"
+    ],
+    "duree_moyenne_vol_heures": 12.2,
+    "nombre_escales_minimum": 0,
+    "prix_visa_transit_dzd": 0,
+    "source_name": "Skyscanner route ALG-BJS",
+    "source_url": "https://www.skyscanner.net/routes/alg/bjsa/algiers-to-beijing.html",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "prix_billet_ar_dzd"
+      ],
+      "note": "Snapshot estimation."
+    }
+  }
+]

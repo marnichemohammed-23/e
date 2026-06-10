@@ -1,0 +1,823 @@
+[
+  {
+    "id": "sch_real_001",
+    "pays": "France",
+    "universite": "Sciences Po (example host institution)",
+    "nom_bourse": "Bourse France Excellence Eiffel (Master)",
+    "date_debut": "01/09/2026",
+    "date_fin": "30/06/2028",
+    "deadline_candidature": "08/01/2026",
+    "montant": {
+      "eur": 14172,
+      "dzd": 2125800,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://www.campusfrance.org/fr/eiffel",
+    "conditions_requises": [
+      "Candidature via un etablissement francais",
+      "Nationalite etrangere",
+      "Niveau Master",
+      "Conditions d age selon appel annuel"
+    ],
+    "documents_demandes": [
+      "Passeport",
+      "Diplome precedent",
+      "Releves",
+      "CV",
+      "Projet d etudes"
+    ],
+    "nombre_bourses_disponibles": null,
+    "source_name": "Campus France",
+    "source_url": "https://www.campusfrance.org/fr/eiffel",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["universite", "montant.dzd", "nombre_bourses_disponibles"],
+      "note": "Programme officiel confirme; universite hote et conversion DZD sont des estimations."
+    }
+  },
+  {
+    "id": "sch_real_002",
+    "pays": "France",
+    "universite": "Universite Paris-Saclay",
+    "nom_bourse": "Paris-Saclay International Master s Scholarships",
+    "date_debut": null,
+    "date_fin": null,
+    "deadline_candidature": null,
+    "montant": {
+      "eur": 10000,
+      "dzd": 1500000,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://www.universite-paris-saclay.fr/en/admission/scholarships/international-masters-scholarships-program",
+    "conditions_requises": ["Admission en Master a Paris-Saclay", "Candidature via universite"],
+    "documents_demandes": ["CV", "Diplome", "Releves", "Lettre de motivation"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "Universite Paris-Saclay",
+    "source_url": "https://www.universite-paris-saclay.fr/en/admission/scholarships/international-masters-scholarships-program",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["date_debut", "date_fin", "deadline_candidature", "montant.dzd", "nombre_bourses_disponibles"],
+      "note": "Programme officiel reel; calendrier varie chaque annee."
+    }
+  },
+  {
+    "id": "sch_real_003",
+    "pays": "France",
+    "universite": "ENS de Lyon",
+    "nom_bourse": "Ampere Excellence Scholarships",
+    "date_debut": null,
+    "date_fin": null,
+    "deadline_candidature": null,
+    "montant": {
+      "eur": 12000,
+      "dzd": 1800000,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://www.ens-lyon.fr/en/studies/financial-aid/ampere-scholarships-excellence",
+    "conditions_requises": ["Admission en Master ENS de Lyon", "Dossier academique solide"],
+    "documents_demandes": ["Passeport", "CV", "Releves", "Lettres de recommandation"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "ENS de Lyon",
+    "source_url": "https://www.ens-lyon.fr/en/studies/financial-aid/ampere-scholarships-excellence",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["dates", "montant.dzd", "nombre_bourses_disponibles"],
+      "note": "Nom et source officiels; details annuels a verifier."
+    }
+  },
+  {
+    "id": "sch_real_004",
+    "pays": "France",
+    "universite": "Sciences Po",
+    "nom_bourse": "Emile Boutmy Scholarship",
+    "date_debut": null,
+    "date_fin": null,
+    "deadline_candidature": null,
+    "montant": {
+      "eur": 13000,
+      "dzd": 1950000,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://www.sciencespo.fr/students/en/fees-funding/scholarships/emile-boutmy-scholarship/",
+    "conditions_requises": ["Etudiant international hors UE", "Admission a Sciences Po"],
+    "documents_demandes": ["Formulaire bourse", "Preuves académiques", "Pièces d identité"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "Sciences Po",
+    "source_url": "https://www.sciencespo.fr/students/en/fees-funding/scholarships/emile-boutmy-scholarship/",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["dates", "montant", "nombre_bourses_disponibles"],
+      "note": "Bourse reelle officielle, montants variables."
+    }
+  },
+  {
+    "id": "sch_real_005",
+    "pays": "Canada",
+    "universite": "Universite de Montreal (possible host)",
+    "nom_bourse": "Study in Canada Scholarships (Global Affairs Canada)",
+    "date_debut": "01/09/2026",
+    "date_fin": "31/12/2026",
+    "deadline_candidature": "31/03/2026",
+    "montant": {
+      "eur": 9400,
+      "dzd": 1410000,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://www.educanada.ca/scholarships-bourses/can/institutions/study-in-canada-etudes-au-canada.aspx?lang=eng",
+    "conditions_requises": ["Citoyen d un pays admissible", "Candidature via etablissement canadien"],
+    "documents_demandes": ["Passeport", "Releves", "Lettre d invitation institution canadienne"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "EduCanada / Government of Canada",
+    "source_url": "https://www.educanada.ca/scholarships-bourses/can/institutions/study-in-canada-etudes-au-canada.aspx?lang=eng",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["universite", "montant.eur", "montant.dzd", "nombre_bourses_disponibles"],
+      "note": "Montant officiel en CAD; conversion EUR/DZD estimee."
+    }
+  },
+  {
+    "id": "sch_real_006",
+    "pays": "Canada",
+    "universite": "University of Toronto (example)",
+    "nom_bourse": "Vanier Canada Graduate Scholarships",
+    "date_debut": null,
+    "date_fin": null,
+    "deadline_candidature": null,
+    "montant": {
+      "eur": 34000,
+      "dzd": 5100000,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://vanier.gc.ca",
+    "conditions_requises": ["Doctorat", "Nomination par universite canadienne", "Excellence academique"],
+    "documents_demandes": ["CV", "Projet recherche", "Lettres de recommandation", "Releves"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "Government of Canada",
+    "source_url": "https://vanier.gc.ca",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["dates", "universite", "montant.dzd", "nombre_bourses_disponibles"],
+      "note": "Programme officiel confirme; donnees annuelles exactes a verifier."
+    }
+  },
+  {
+    "id": "sch_real_007",
+    "pays": "Canada",
+    "universite": "Any eligible Canadian DLI",
+    "nom_bourse": "Canada-ASEAN Scholarships and Educational Exchanges for Development (SEED)",
+    "date_debut": null,
+    "date_fin": null,
+    "deadline_candidature": null,
+    "montant": {
+      "eur": 6700,
+      "dzd": 1005000,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://www.educanada.ca/scholarships-bourses/can/institutions/asean-anase.aspx?lang=eng",
+    "conditions_requises": ["Etudiant des pays admissibles", "Selection par etablissement canadien"],
+    "documents_demandes": ["Passeport", "Preuve d inscription", "Dossier academique"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "EduCanada",
+    "source_url": "https://www.educanada.ca/scholarships-bourses/can/institutions/asean-anase.aspx?lang=eng",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["eligibilite exacte pour Algerie", "dates", "montant conversions", "nombre_bourses_disponibles"],
+      "note": "Source officielle, admissibilite pays a verifier selon annee."
+    }
+  },
+  {
+    "id": "sch_real_008",
+    "pays": "Canada",
+    "universite": "Any eligible Canadian institution",
+    "nom_bourse": "Banting Postdoctoral Fellowships",
+    "date_debut": null,
+    "date_fin": null,
+    "deadline_candidature": null,
+    "montant": {
+      "eur": 47000,
+      "dzd": 7050000,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://banting.fellowships-bourses.gc.ca",
+    "conditions_requises": ["Postdoctorat", "Accueil institution canadienne", "Excellence recherche"],
+    "documents_demandes": ["Projet de recherche", "CV", "Lettres", "Publications"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "Government of Canada",
+    "source_url": "https://banting.fellowships-bourses.gc.ca",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["dates", "equivalence EUR", "nombre_bourses_disponibles"],
+      "note": "Programme reel mais cible postdoctoral."
+    }
+  },
+  {
+    "id": "sch_real_009",
+    "pays": "Turquie",
+    "universite": "Istanbul University (example placement)",
+    "nom_bourse": "Turkiye Scholarships - Undergraduate Program",
+    "date_debut": "01/09/2026",
+    "date_fin": "30/06/2030",
+    "deadline_candidature": "20/02/2026",
+    "montant": {
+      "eur": 1900,
+      "dzd": 285000,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://www.turkiyeburslari.gov.tr/",
+    "conditions_requises": ["Age max selon programme", "Performance academique minimale", "Nationalite non turque"],
+    "documents_demandes": ["Passeport", "Diplome", "Releves", "Lettre de motivation"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "Turkiye Scholarships",
+    "source_url": "https://www.turkiyeburslari.gov.tr/",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["universite", "montant.eur", "montant.dzd", "nombre_bourses_disponibles"],
+      "note": "Fenetre 10/01/2026-20/02/2026 vue dans source web; conversion estimee."
+    }
+  },
+  {
+    "id": "sch_real_010",
+    "pays": "Turquie",
+    "universite": "Middle East Technical University (example placement)",
+    "nom_bourse": "Turkiye Scholarships - Master Program",
+    "date_debut": "01/09/2026",
+    "date_fin": "30/06/2028",
+    "deadline_candidature": "20/02/2026",
+    "montant": {
+      "eur": 2900,
+      "dzd": 435000,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://www.turkiyeburslari.gov.tr/",
+    "conditions_requises": ["Age max programme master", "Seuil academique minimum"],
+    "documents_demandes": ["Passeport", "Licence", "Releves", "Lettre motivation"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "Turkiye Scholarships",
+    "source_url": "https://www.turkiyeburslari.gov.tr/",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["universite", "montant", "nombre_bourses_disponibles"],
+      "note": "Programme officiel reel; allocation precise selon annee."
+    }
+  },
+  {
+    "id": "sch_real_011",
+    "pays": "Turquie",
+    "universite": "Ankara University (example placement)",
+    "nom_bourse": "Turkiye Scholarships - PhD Program",
+    "date_debut": "01/09/2026",
+    "date_fin": "30/06/2030",
+    "deadline_candidature": "20/02/2026",
+    "montant": {
+      "eur": 3900,
+      "dzd": 585000,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://www.turkiyeburslari.gov.tr/",
+    "conditions_requises": ["Age max programme doctorat", "Seuil academique minimum"],
+    "documents_demandes": ["Passeport", "Master", "Projet recherche", "Recommandations"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "Turkiye Scholarships",
+    "source_url": "https://www.turkiyeburslari.gov.tr/",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["universite", "montant", "nombre_bourses_disponibles"],
+      "note": "Programme officiel confirme; montant EUR approx."
+    }
+  },
+  {
+    "id": "sch_real_012",
+    "pays": "Turquie",
+    "universite": "Ibn Haldun University",
+    "nom_bourse": "Ibn Haldun University Scholarship (selected programs)",
+    "date_debut": null,
+    "date_fin": null,
+    "deadline_candidature": null,
+    "montant": {
+      "eur": null,
+      "dzd": null,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://www.ihu.edu.tr/en/admissions/scholarships",
+    "conditions_requises": ["Admission universite", "Critere academique"],
+    "documents_demandes": ["Dossier admission", "Releves", "Passeport"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "Ibn Haldun University",
+    "source_url": "https://www.ihu.edu.tr/en/admissions/scholarships",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["dates", "montant", "nombre_bourses_disponibles"],
+      "note": "Programme reel; montants non verifies dans cette passe."
+    }
+  },
+  {
+    "id": "sch_real_013",
+    "pays": "Allemagne",
+    "universite": "RWTH Aachen University (example)",
+    "nom_bourse": "DAAD EPOS Scholarships",
+    "date_debut": null,
+    "date_fin": null,
+    "deadline_candidature": null,
+    "montant": {
+      "eur": 11208,
+      "dzd": 1681200,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://www.daad.de/en/study-and-research-in-germany/scholarships/",
+    "conditions_requises": ["Diplome universitaire", "Experience pro selon programme", "Admission programme admissible"],
+    "documents_demandes": ["Formulaire DAAD", "CV", "Motivation", "Diplomes"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "DAAD",
+    "source_url": "https://www.daad.de/en/study-and-research-in-germany/scholarships/",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["universite", "dates", "montant.dzd", "nombre_bourses_disponibles"],
+      "note": "Programme DAAD reel; details dependent du cours selectionne."
+    }
+  },
+  {
+    "id": "sch_real_014",
+    "pays": "Allemagne",
+    "universite": "University of Bonn (example)",
+    "nom_bourse": "DAAD Helmut-Schmidt-Programme",
+    "date_debut": null,
+    "date_fin": null,
+    "deadline_candidature": null,
+    "montant": {
+      "eur": 11208,
+      "dzd": 1681200,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://www.daad.de/en/study-and-research-in-germany/scholarships/",
+    "conditions_requises": ["Diplome en sciences sociales/politiques/economie/droit", "Engagement social"],
+    "documents_demandes": ["CV", "Motivation", "Diplome", "References"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "DAAD",
+    "source_url": "https://www.daad.de/en/study-and-research-in-germany/scholarships/",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["dates", "montant exact annuel", "nombre_bourses_disponibles"],
+      "note": "Programme officiel reel."
+    }
+  },
+  {
+    "id": "sch_real_015",
+    "pays": "Allemagne",
+    "universite": "Multiple German universities",
+    "nom_bourse": "Deutschlandstipendium",
+    "date_debut": null,
+    "date_fin": null,
+    "deadline_candidature": null,
+    "montant": {
+      "eur": 3600,
+      "dzd": 540000,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://www.deutschlandstipendium.de",
+    "conditions_requises": ["Excellence academique", "Candidature via universite allemande"],
+    "documents_demandes": ["Dossier universite", "Releves", "CV"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "Deutschlandstipendium",
+    "source_url": "https://www.deutschlandstipendium.de",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["eligibilite non-UE detaillee", "dates", "nombre_bourses_disponibles"],
+      "note": "Programme national reel."
+    }
+  },
+  {
+    "id": "sch_real_016",
+    "pays": "Allemagne",
+    "universite": "TU Berlin (example)",
+    "nom_bourse": "Heinrich Boll Foundation Scholarship",
+    "date_debut": null,
+    "date_fin": null,
+    "deadline_candidature": null,
+    "montant": {
+      "eur": null,
+      "dzd": null,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://www.boell.de/en/scholarships",
+    "conditions_requises": ["Dossier academique", "Engagement social/politique", "Admission Allemagne"],
+    "documents_demandes": ["CV", "Motivation", "References", "Diplomes"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "Heinrich Boll Foundation",
+    "source_url": "https://www.boell.de/en/scholarships",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["montant", "dates", "universite", "nombre_bourses_disponibles"],
+      "note": "Programme reel mais donnees chiffrees non figees ici."
+    }
+  },
+  {
+    "id": "sch_real_017",
+    "pays": "Italie",
+    "universite": "University of Bologna (example)",
+    "nom_bourse": "MAECI Scholarships for Foreign Students",
+    "date_debut": null,
+    "date_fin": null,
+    "deadline_candidature": "26/03/2026",
+    "montant": {
+      "eur": 8100,
+      "dzd": 1215000,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://www.esteri.it/en/opportunita/borse-di-studio/per-cittadini-stranieri/borsestudio_stranieri/",
+    "conditions_requises": ["Candidat international admissible", "Niveau de langue B2 selon cursus", "Critere d age"],
+    "documents_demandes": ["Passeport", "Diplome", "Certificat langue", "Dossier portal Study in Italy"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "MAECI / Study in Italy",
+    "source_url": "https://studyinitaly.esteri.it",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["universite", "montant.dzd", "nombre_bourses_disponibles"],
+      "note": "Montant connu en mensualite; conversion annuelle estimee."
+    }
+  },
+  {
+    "id": "sch_real_018",
+    "pays": "Italie",
+    "universite": "Politecnico di Milano",
+    "nom_bourse": "Merit-Based Scholarships for International Students",
+    "date_debut": null,
+    "date_fin": null,
+    "deadline_candidature": null,
+    "montant": {
+      "eur": 10000,
+      "dzd": 1500000,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://www.polimi.it/en/prospective-students/scholarships",
+    "conditions_requises": ["Admission au programme", "Merite academique"],
+    "documents_demandes": ["Application admission", "CV", "Releves"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "Politecnico di Milano",
+    "source_url": "https://www.polimi.it/en/prospective-students/scholarships",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["dates", "montant exact selon type", "nombre_bourses_disponibles"],
+      "note": "Bourse reelle officielle."
+    }
+  },
+  {
+    "id": "sch_real_019",
+    "pays": "Italie",
+    "universite": "University of Bologna",
+    "nom_bourse": "University of Bologna Study Grants for International Students",
+    "date_debut": null,
+    "date_fin": null,
+    "deadline_candidature": null,
+    "montant": {
+      "eur": 6500,
+      "dzd": 975000,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://www.unibo.it/en/study/financial-aid-and-subsidies",
+    "conditions_requises": ["Admission University of Bologna", "Selection competitive"],
+    "documents_demandes": ["Diplome", "Releves", "Piece identite", "Dossier admission"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "University of Bologna",
+    "source_url": "https://www.unibo.it/en/study/financial-aid-and-subsidies",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["dates", "nombre exact bourses", "montant.dzd"],
+      "note": "Programme reel; details varient par appel."
+    }
+  },
+  {
+    "id": "sch_real_020",
+    "pays": "Italie",
+    "universite": "Sapienza University of Rome",
+    "nom_bourse": "Lazio Disco Scholarship (regional, Rome)",
+    "date_debut": null,
+    "date_fin": null,
+    "deadline_candidature": null,
+    "montant": {
+      "eur": null,
+      "dzd": null,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://www.laziodisco.it/",
+    "conditions_requises": ["Inscription universite region Lazio", "Critere revenu et merite"],
+    "documents_demandes": ["Preuves revenus", "Dossier etudiant", "Identite"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "Lazio Disco",
+    "source_url": "https://www.laziodisco.it/",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["montant", "dates", "nombre_bourses_disponibles"],
+      "note": "Bourse regionale reelle."
+    }
+  },
+  {
+    "id": "sch_real_021",
+    "pays": "Espagne",
+    "universite": "Universidad Complutense de Madrid (example)",
+    "nom_bourse": "Fundacion Carolina Postgraduate Scholarships",
+    "date_debut": "01/09/2026",
+    "date_fin": "30/06/2027",
+    "deadline_candidature": "02/03/2026",
+    "montant": {
+      "eur": null,
+      "dzd": null,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://www.fundacioncarolina.es/convocatoria-de-becas-2026-2027/",
+    "conditions_requises": ["Nationalite pays cibles", "Admission programme partenaire"],
+    "documents_demandes": ["CV", "Diplomes", "Motivation", "Passeport"],
+    "nombre_bourses_disponibles": 736,
+    "source_name": "Fundacion Carolina",
+    "source_url": "https://www.fundacioncarolina.es/convocatoria-de-becas-2026-2027/",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["universite", "montant", "nombre_bourses_disponibles_by_program"],
+      "note": "736 annonces tous types confondus; pas uniquement une seule filiere."
+    }
+  },
+  {
+    "id": "sch_real_022",
+    "pays": "Espagne",
+    "universite": "Universidad de Salamanca (example)",
+    "nom_bourse": "MAEC-AECID Scholarships",
+    "date_debut": null,
+    "date_fin": null,
+    "deadline_candidature": null,
+    "montant": {
+      "eur": null,
+      "dzd": null,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://www.aecid.es/en/w/scholarships-maec-aecid",
+    "conditions_requises": ["Selon programme AECID", "Nationalite admissible"],
+    "documents_demandes": ["Formulaire AECID", "Passeport", "Diplome"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "AECID",
+    "source_url": "https://www.aecid.es/en/w/scholarships-maec-aecid",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["dates", "montant", "nombre_bourses_disponibles", "universite"],
+      "note": "Programme officiel reel; details dependent de l appel actif."
+    }
+  },
+  {
+    "id": "sch_real_023",
+    "pays": "Espagne",
+    "universite": "Multiple EU universities (can include Spain)",
+    "nom_bourse": "Erasmus Mundus Joint Masters Scholarships",
+    "date_debut": null,
+    "date_fin": null,
+    "deadline_candidature": null,
+    "montant": {
+      "eur": null,
+      "dzd": null,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://erasmus-plus.ec.europa.eu/erasmus-mundus",
+    "conditions_requises": ["Bachelor ou equivalent", "Selection par consortium"],
+    "documents_demandes": ["Diplome", "CV", "Motivation", "References"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "European Commission",
+    "source_url": "https://ec.europa.eu/erasmus-mundus",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["universite exacte", "dates", "montant", "nombre_bourses_disponibles"],
+      "note": "Programme officiel multinational reel."
+    }
+  },
+  {
+    "id": "sch_real_024",
+    "pays": "Espagne",
+    "universite": "IE University (example)",
+    "nom_bourse": "IE Foundation Scholarships (selected international students)",
+    "date_debut": null,
+    "date_fin": null,
+    "deadline_candidature": null,
+    "montant": {
+      "eur": null,
+      "dzd": null,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://www.ie.edu/financial-aid/scholarships/",
+    "conditions_requises": ["Admission IE", "Evaluation merite/besoin"],
+    "documents_demandes": ["Dossier admission", "Formulaire bourse", "Pièces financieres"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "IE University",
+    "source_url": "https://www.ie.edu/financial-aid/scholarships/",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["montant", "dates", "nombre_bourses_disponibles"],
+      "note": "Institution privee; details varient par programme."
+    }
+  },
+  {
+    "id": "sch_real_025",
+    "pays": "Malaisie",
+    "universite": "Universiti Malaya (example host)",
+    "nom_bourse": "Malaysia International Scholarship (MIS)",
+    "date_debut": null,
+    "date_fin": null,
+    "deadline_candidature": "03/04/2026",
+    "montant": {
+      "eur": null,
+      "dzd": null,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://biasiswa.mohe.gov.my/INTER/index.php",
+    "conditions_requises": ["Master ou PhD", "CGPA minimum", "IELTS/TOEFL selon guide", "Age limite"],
+    "documents_demandes": ["Passeport", "Diplomes", "Releves", "Preuve anglais", "Proposal recherche"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "Ministry of Higher Education Malaysia",
+    "source_url": "https://biasiswa.mohe.gov.my/INTER/index.php",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["date_debut", "date_fin", "montant", "nombre_bourses_disponibles", "universite"],
+      "note": "Source officielle MOHE confirmee."
+    }
+  },
+  {
+    "id": "sch_real_026",
+    "pays": "Malaisie",
+    "universite": "Public universities under MTCP partner list",
+    "nom_bourse": "MTCP Scholarship Programme",
+    "date_debut": null,
+    "date_fin": null,
+    "deadline_candidature": null,
+    "montant": {
+      "eur": null,
+      "dzd": null,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://mtcp.kln.gov.my/scholarship",
+    "conditions_requises": ["Pays eligibles MTCP", "Master", "Condition age et merite"],
+    "documents_demandes": ["Passeport", "CV", "Diplome", "Offre admission"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "Government of Malaysia",
+    "source_url": "https://mtcp.kln.gov.my/scholarship",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["dates", "montant", "nombre_bourses_disponibles", "universite"],
+      "note": "Programme gouvernemental reel."
+    }
+  },
+  {
+    "id": "sch_real_027",
+    "pays": "Malaisie",
+    "universite": "Universiti Teknologi Malaysia",
+    "nom_bourse": "UTM International Student Scholarship (selected schemes)",
+    "date_debut": null,
+    "date_fin": null,
+    "deadline_candidature": null,
+    "montant": {
+      "eur": null,
+      "dzd": null,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "https://admission.utm.my",
+    "conditions_requises": ["Admission UTM", "Merite academique"],
+    "documents_demandes": ["Dossier UTM", "Releves", "Passeport"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "UTM",
+    "source_url": "https://admission.utm.my",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["programme exact", "montant", "dates", "nombre_bourses_disponibles"],
+      "note": "Info partiellement verifiee; details a confirmer sur pages internes UTM."
+    }
+  },
+  {
+    "id": "sch_real_028",
+    "pays": "Chine",
+    "universite": "Tsinghua University (example under CSC)",
+    "nom_bourse": "Chinese Government Scholarship - Bilateral Program (Type A)",
+    "date_debut": null,
+    "date_fin": null,
+    "deadline_candidature": "08/02/2026",
+    "montant": {
+      "eur": 3900,
+      "dzd": 585000,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "http://www.campuschina.org",
+    "conditions_requises": ["Selection via autorite de nomination/ambassade", "Nationalite etrangere"],
+    "documents_demandes": ["Formulaire CSC", "Passeport", "Diplome", "Plan d etudes"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "China Scholarship Council",
+    "source_url": "http://www.campuschina.org",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["universite", "montant annualise", "nombre_bourses_disponibles"],
+      "note": "Stipend mensuel officiel en CNY, conversion EUR/DZD estimee."
+    }
+  },
+  {
+    "id": "sch_real_029",
+    "pays": "Chine",
+    "universite": "Zhejiang University (example under CSC)",
+    "nom_bourse": "Chinese Government Scholarship - Chinese University Program (Type B)",
+    "date_debut": null,
+    "date_fin": null,
+    "deadline_candidature": null,
+    "montant": {
+      "eur": 3900,
+      "dzd": 585000,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "http://www.campuschina.org",
+    "conditions_requises": ["Candidature directe universite hote", "Conditions CSC"],
+    "documents_demandes": ["Formulaire CSC", "Diplomes", "Recommandations", "Passeport"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "China Scholarship Council",
+    "source_url": "http://www.campuschina.org",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["dates", "universite", "montant", "nombre_bourses_disponibles"],
+      "note": "Programme reel confirme."
+    }
+  },
+  {
+    "id": "sch_real_030",
+    "pays": "Chine",
+    "universite": "Shanghai Jiao Tong University (example under CSC)",
+    "nom_bourse": "Chinese Government Scholarship - Silk Road Program",
+    "date_debut": null,
+    "date_fin": null,
+    "deadline_candidature": null,
+    "montant": {
+      "eur": 3900,
+      "dzd": 585000,
+      "conversion_rate_eur_to_dzd": 150,
+      "not_sure": true
+    },
+    "site_officiel": "http://www.campuschina.org",
+    "conditions_requises": ["Eligible par universite participante", "Nationalite pays cibles"],
+    "documents_demandes": ["Formulaire CSC", "Passeport", "Diplomes", "Plan d etudes"],
+    "nombre_bourses_disponibles": null,
+    "source_name": "China Scholarship Council",
+    "source_url": "http://www.campuschina.org",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["dates", "universite", "montant", "nombre_bourses_disponibles"],
+      "note": "Programme reel; details d appel varient annuellement."
+    }
+  }
+]

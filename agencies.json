@@ -1,0 +1,36 @@
+[
+  {"id":"ag001","nom":"Cap Orientation DZ","adresse":"12 Rue Didouche Mourad","ville":"Alger","telephone":"+213550100101","email":"contact@caporientation-dz.com","certifiee":true,"nbSignalements":1,"noteMoyenne":4.5,"dateVerification":"2026-01-14"},
+  {"id":"ag002","nom":"Nour Study Consulting","adresse":"45 Bd Mohamed V","ville":"Alger","telephone":"+213550100102","email":"hello@nourstudy.dz","certifiee":true,"nbSignalements":0,"noteMoyenne":4.7,"dateVerification":"2025-12-02"},
+  {"id":"ag003","nom":"Horizon Etudes International","adresse":"8 Rue Hassiba Ben Bouali","ville":"Alger","telephone":"+213550100103","email":"info@horizon-etudes.dz","certifiee":true,"nbSignalements":2,"noteMoyenne":4.2,"dateVerification":"2026-02-20"},
+  {"id":"ag004","nom":"Atlas Campus Services","adresse":"23 Rue Pasteur","ville":"Alger","telephone":"+213550100104","email":"contact@atlascampus.dz","certifiee":true,"nbSignalements":1,"noteMoyenne":4.4,"dateVerification":"2025-11-10"},
+  {"id":"ag005","nom":"Futur Plus Alger","adresse":"67 Rue Larbi Ben M hidi","ville":"Alger","telephone":"+213550100105","email":"support@futurplus.dz","certifiee":true,"nbSignalements":3,"noteMoyenne":4.1,"dateVerification":"2026-03-05"},
+  {"id":"ag006","nom":"Bridge2Campus","adresse":"31 Rue Ali Boumendjel","ville":"Alger","telephone":"+213550100106","email":"team@bridge2campus.dz","certifiee":true,"nbSignalements":0,"noteMoyenne":4.8,"dateVerification":"2025-10-29"},
+  {"id":"ag007","nom":"EuroMaghreb Orientation","adresse":"14 Rue Ahmed Zabana","ville":"Alger","telephone":"+213550100107","email":"contact@euromaghreb.dz","certifiee":true,"nbSignalements":2,"noteMoyenne":4.0,"dateVerification":"2026-02-01"},
+  {"id":"ag008","nom":"Smart Visa Connect","adresse":"5 Rue des Freres Belhadj","ville":"Alger","telephone":"+213550100108","email":"admin@smartvisaconnect.dz","certifiee":false,"nbSignalements":9,"noteMoyenne":2.6,"dateVerification":null},
+  {"id":"ag009","nom":"Global Route Student","adresse":"18 Rue Emir Abdelkader","ville":"Alger","telephone":"+213550100109","email":"contact@globalroute.dz","certifiee":false,"nbSignalements":11,"noteMoyenne":2.3,"dateVerification":null},
+  {"id":"ag010","nom":"UpStudy Adviser","adresse":"42 Rue Meissonnier","ville":"Alger","telephone":"+213550100110","email":"help@upstudyadviser.dz","certifiee":false,"nbSignalements":7,"noteMoyenne":2.9,"dateVerification":null},
+  {"id":"ag011","nom":"Premier Choice Campus","adresse":"60 Rue Khelifa Boukhalfa","ville":"Alger","telephone":"+213550100111","email":"office@premierchoice.dz","certifiee":false,"nbSignalements":13,"noteMoyenne":1.9,"dateVerification":null},
+  {"id":"ag012","nom":"Alger Student Path","adresse":"9 Rue des Aurès","ville":"Alger","telephone":"+213550100112","email":"service@studentpath.dz","certifiee":false,"nbSignalements":8,"noteMoyenne":2.7,"dateVerification":null},
+
+  {"id":"ag013","nom":"Oran Campus Guide","adresse":"11 Avenue Larbi Tebessi","ville":"Oran","telephone":"+213550200113","email":"contact@orancampusguide.dz","certifiee":true,"nbSignalements":1,"noteMoyenne":4.3,"dateVerification":"2026-01-22"},
+  {"id":"ag014","nom":"WestMed Orientation","adresse":"26 Rue Khemisti","ville":"Oran","telephone":"+213550200114","email":"info@westmedorientation.dz","certifiee":true,"nbSignalements":0,"noteMoyenne":4.6,"dateVerification":"2025-12-18"},
+  {"id":"ag015","nom":"Oran Scholar Hub","adresse":"7 Bd Front de Mer","ville":"Oran","telephone":"+213550200115","email":"hello@oranscholarhub.dz","certifiee":true,"nbSignalements":2,"noteMoyenne":4.1,"dateVerification":"2026-02-09"},
+  {"id":"ag016","nom":"Vision Etudes Oran","adresse":"39 Rue Mostefa Ben Boulaïd","ville":"Oran","telephone":"+213550200116","email":"contact@visionoran.dz","certifiee":true,"nbSignalements":3,"noteMoyenne":3.9,"dateVerification":"2025-11-26"},
+  {"id":"ag017","nom":"Gateway Student Oran","adresse":"52 Rue Miramar","ville":"Oran","telephone":"+213550200117","email":"admin@gatewayoran.dz","certifiee":false,"nbSignalements":10,"noteMoyenne":2.4,"dateVerification":null},
+  {"id":"ag018","nom":"Altair Orientation","adresse":"15 Rue Bouamama","ville":"Oran","telephone":"+213550200118","email":"contact@altair-orientation.dz","certifiee":false,"nbSignalements":6,"noteMoyenne":3.0,"dateVerification":null},
+
+  {"id":"ag019","nom":"Constantine Study Point","adresse":"3 Rue Abane Ramdane","ville":"Constantine","telephone":"+213550300119","email":"info@studypoint-const.dz","certifiee":true,"nbSignalements":1,"noteMoyenne":4.4,"dateVerification":"2026-03-01"},
+  {"id":"ag020","nom":"Cirta Orientation Center","adresse":"28 Avenue Aouati Mustapha","ville":"Constantine","telephone":"+213550300120","email":"contact@cirtaorientation.dz","certifiee":true,"nbSignalements":0,"noteMoyenne":4.7,"dateVerification":"2026-01-08"},
+  {"id":"ag021","nom":"EastBridge Campus","adresse":"44 Rue Kitouni Abdelmalek","ville":"Constantine","telephone":"+213550300121","email":"service@eastbridgecampus.dz","certifiee":true,"nbSignalements":2,"noteMoyenne":4.2,"dateVerification":"2025-10-14"},
+  {"id":"ag022","nom":"Nova Visa Constantine","adresse":"17 Rue Belouizdad","ville":"Constantine","telephone":"+213550300122","email":"support@novavisa-const.dz","certifiee":false,"nbSignalements":12,"noteMoyenne":2.1,"dateVerification":null},
+  {"id":"ag023","nom":"ProStudent Hub","adresse":"6 Rue Benbadis","ville":"Constantine","telephone":"+213550300123","email":"help@prostudenthub.dz","certifiee":false,"nbSignalements":7,"noteMoyenne":2.8,"dateVerification":null},
+
+  {"id":"ag024","nom":"Annaba International Desk","adresse":"10 Cours de la Révolution","ville":"Annaba","telephone":"+213550400124","email":"contact@annabadesk.dz","certifiee":true,"nbSignalements":1,"noteMoyenne":4.5,"dateVerification":"2026-02-14"},
+  {"id":"ag025","nom":"Bouna Campus Link","adresse":"36 Rue Ibn Khaldoun","ville":"Annaba","telephone":"+213550400125","email":"info@bounacampuslink.dz","certifiee":true,"nbSignalements":2,"noteMoyenne":4.0,"dateVerification":"2025-12-07"},
+  {"id":"ag026","nom":"BlueSea Orientation","adresse":"21 Rue Sidi Brahim","ville":"Annaba","telephone":"+213550400126","email":"admin@blueseaorientation.dz","certifiee":false,"nbSignalements":9,"noteMoyenne":2.5,"dateVerification":null},
+  {"id":"ag027","nom":"NordEst Etudes","adresse":"13 Rue El Hattab","ville":"Annaba","telephone":"+213550400127","email":"contact@nordestetudes.dz","certifiee":false,"nbSignalements":5,"noteMoyenne":3.1,"dateVerification":null},
+
+  {"id":"ag028","nom":"Kabylie Study Services","adresse":"5 Bd Abane Ramdane","ville":"Tizi Ouzou","telephone":"+213550500128","email":"contact@kabylie-study.dz","certifiee":true,"nbSignalements":1,"noteMoyenne":4.3,"dateVerification":"2026-03-11"},
+  {"id":"ag029","nom":"Djurdjura Orientation","adresse":"19 Rue Krim Belkacem","ville":"Tizi Ouzou","telephone":"+213550500129","email":"info@djurdjuraorientation.dz","certifiee":true,"nbSignalements":0,"noteMoyenne":4.6,"dateVerification":"2025-11-03"},
+  {"id":"ag030","nom":"Young Future Tizi","adresse":"27 Rue Lamali Ahmed","ville":"Tizi Ouzou","telephone":"+213550500130","email":"support@youngfuturetizi.dz","certifiee":false,"nbSignalements":15,"noteMoyenne":1.8,"dateVerification":null}
+]

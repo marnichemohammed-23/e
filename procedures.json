@@ -1,0 +1,105 @@
+[
+  {
+    "id": "pr001",
+    "pays": "France",
+    "titre": "Procedure etudes France depuis l Algerie",
+    "description": "Parcours complet Campus France + visa etudiant long sejour (VLS-TS).",
+    "etapes": [
+      {"id":"fr_e1","titre":"Creer compte Campus France","description":"Inscription sur la plateforme Etudes en France et remplissage du dossier.","duree":"2-4 jours"},
+      {"id":"fr_e2","titre":"Constituer dossier academique","description":"Ajouter diplomes, releves, CV, lettre de motivation et choix des formations.","duree":"1-2 semaines"},
+      {"id":"fr_e3","titre":"Passer entretien Campus France","description":"Preparer projet d etudes et passer l entretien pedagogique.","duree":"1 jour"},
+      {"id":"fr_e4","titre":"Recevoir admission","description":"Suivre les reponses des universites et accepter l offre choisie.","duree":"2-8 semaines"},
+      {"id":"fr_e5","titre":"Demande France-Visas","description":"Remplir la demande VLS-TS et payer les frais de dossier.","duree":"1-3 jours"},
+      {"id":"fr_e6","titre":"Deposer dossier biometrie","description":"Prendre rendez-vous et deposer le dossier au centre de visa.","duree":"1 jour"},
+      {"id":"fr_e7","titre":"Voyage et validation OFII","description":"A l arrivee, valider le visa long sejour selon les regles en vigueur.","duree":"1-2 semaines"}
+    ],
+    "documentsRequis": ["Passeport valide","Preinscription/Admission","Justificatif de ressources","Justificatif de logement","Assurance voyage","Photos d identite"],
+    "liensOfficiels": ["https://www.algerie.campusfrance.org/","https://www.france-visas.gouv.fr/","https://www.service-public.fr/"],
+    "dureeEstimee": "2 a 5 mois"
+  },
+  {
+    "id": "pr002",
+    "pays": "Canada",
+    "titre": "Procedure permis d etudes Canada",
+    "description": "Demarche IRCC pour permis d etudes avec biometrie.",
+    "etapes": [
+      {"id":"ca_e1","titre":"Obtenir lettre d acceptation (DLI)","description":"Recevoir une admission d un etablissement designe.","duree":"2-10 semaines"},
+      {"id":"ca_e2","titre":"Preparer preuves financieres","description":"Reunir relevés bancaires, prise en charge, frais de scolarite et de vie.","duree":"1 semaine"},
+      {"id":"ca_e3","titre":"Soumettre dossier IRCC","description":"Creer un compte IRCC, televerser les documents et payer les frais.","duree":"2-3 jours"},
+      {"id":"ca_e4","titre":"Biometrie","description":"Recevoir lettre d instruction et faire la biometrie dans le centre agreé.","duree":"1-2 semaines"},
+      {"id":"ca_e5","titre":"Suivi medical (si demande)","description":"Passer l examen medical aupres d un medecin panel.","duree":"1-3 semaines"},
+      {"id":"ca_e6","titre":"Decision et preparation voyage","description":"Recevoir lettre d introduction puis organiser le voyage.","duree":"2-8 semaines"}
+    ],
+    "documentsRequis": ["Passeport","Lettre d acceptation DLI","Preuves financieres","Photos","Formulaires IRCC","Resultats de langue (selon programme)"],
+    "liensOfficiels": ["https://www.canada.ca/fr/immigration-refugies-citoyennete/services/etudier-canada.html","https://www.canada.ca/fr/immigration-refugies-citoyennete/services/demande-compte.html"],
+    "dureeEstimee": "1 a 4 mois"
+  },
+  {
+    "id": "pr003",
+    "pays": "Turquie",
+    "titre": "Procedure visa etudiant Turquie",
+    "description": "Demarche admission universitaire puis demande de visa etudiant.",
+    "etapes": [
+      {"id":"tr_e1","titre":"Choisir universite et programme","description":"Selectionner les universites publiques/privees et verifier conditions.","duree":"3-7 jours"},
+      {"id":"tr_e2","titre":"Deposer candidature","description":"Soumettre dossier academique en ligne.","duree":"1-2 semaines"},
+      {"id":"tr_e3","titre":"Recevoir lettre d admission","description":"Obtenir l acceptation officielle de l universite.","duree":"2-6 semaines"},
+      {"id":"tr_e4","titre":"Demande de visa","description":"Prendre rendez-vous et deposer dossier a l ambassade/consulat.","duree":"1 semaine"},
+      {"id":"tr_e5","titre":"Entree en Turquie","description":"Voyager avec visa et documents originaux.","duree":"1-5 jours"},
+      {"id":"tr_e6","titre":"Permis de sejour etudiant","description":"Demander l ikamet etudiant apres l arrivee.","duree":"1-3 semaines"}
+    ],
+    "documentsRequis": ["Passeport","Lettre d admission","Photos","Preuve de ressources","Assurance sante","Justificatif de logement"],
+    "liensOfficiels": ["https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa","https://www.goc.gov.tr/","https://algeria.emb.mfa.gov.tr/"],
+    "dureeEstimee": "1.5 a 3 mois"
+  },
+  {
+    "id": "pr004",
+    "pays": "Allemagne",
+    "titre": "Procedure visa national D Allemagne",
+    "description": "Admission universitaire + preuve financiere (souvent compte bloque) + visa etudiant.",
+    "etapes": [
+      {"id":"de_e1","titre":"Admission universite","description":"Obtenir une Zulassung de l universite allemande.","duree":"3-10 semaines"},
+      {"id":"de_e2","titre":"Preuve de financement","description":"Ouvrir compte bloque ou fournir bourse/garantie financiere.","duree":"1-3 semaines"},
+      {"id":"de_e3","titre":"Preparer dossier visa","description":"Rassembler formulaires, assurance, logement et documents academiques.","duree":"1 semaine"},
+      {"id":"de_e4","titre":"Rendez-vous visa","description":"Deposer dossier complet au service consulaire allemand.","duree":"1 jour"},
+      {"id":"de_e5","titre":"Attente decision","description":"Suivre le traitement et repondre aux demandes supplementaires.","duree":"4-10 semaines"},
+      {"id":"de_e6","titre":"Arrivee et inscription","description":"Inscription a l universite et enregistrement residence.","duree":"1-2 semaines"},
+      {"id":"de_e7","titre":"Titre de sejour","description":"Demander le permis de sejour etudiant localement.","duree":"2-6 semaines"}
+    ],
+    "documentsRequis": ["Passeport","Admission universite","Preuve financement","Assurance maladie","CV","Lettre de motivation"],
+    "liensOfficiels": ["https://www.auswaertiges-amt.de/en/visa-service","https://alger.diplo.de/","https://www.daad.de/en/"],
+    "dureeEstimee": "2 a 6 mois"
+  },
+  {
+    "id": "pr005",
+    "pays": "Malaisie",
+    "titre": "Procedure Student Pass Malaisie",
+    "description": "Admission par universite puis traitement via EMGS et immigration.",
+    "etapes": [
+      {"id":"my_e1","titre":"Admission universite","description":"Recevoir lettre d offre de l etablissement malaisien.","duree":"2-8 semaines"},
+      {"id":"my_e2","titre":"Soumission EMGS","description":"L universite soumet la demande de pass etudiant via EMGS.","duree":"1 semaine"},
+      {"id":"my_e3","titre":"Validation et approbation","description":"Suivi de l approbation et reception de la lettre VAL si applicable.","duree":"2-6 semaines"},
+      {"id":"my_e4","titre":"Entree en Malaisie","description":"Voyage avec documents d approbation.","duree":"1-5 jours"},
+      {"id":"my_e5","titre":"Finaliser Student Pass","description":"Formalites biometrie/sante/immigration apres arrivee.","duree":"1-3 semaines"}
+    ],
+    "documentsRequis": ["Passeport","Lettre d admission","Photos","Preuve financiere","Certificat medical","Assurance"],
+    "liensOfficiels": ["https://educationmalaysia.gov.my/","https://www.imi.gov.my/","https://visa.educationmalaysia.gov.my/"],
+    "dureeEstimee": "1.5 a 3.5 mois"
+  },
+  {
+    "id": "pr006",
+    "pays": "Italie",
+    "titre": "Procedure visa etudiant Italie",
+    "description": "Preinscription (Universitaly selon cas), puis visa national type D pour etudes.",
+    "etapes": [
+      {"id":"it_e1","titre":"Choisir programme et universite","description":"Verifier prerequis academiques et linguistiques.","duree":"3-7 jours"},
+      {"id":"it_e2","titre":"Preinscription","description":"Completer la preinscription via Universitaly si requis.","duree":"1-2 semaines"},
+      {"id":"it_e3","titre":"Admission","description":"Recevoir lettre d admission officielle.","duree":"2-8 semaines"},
+      {"id":"it_e4","titre":"Demande visa etudes","description":"Soumettre dossier visa type D au consulat/centre partenaire.","duree":"1 semaine"},
+      {"id":"it_e5","titre":"Preparation depart","description":"Organiser logement, assurance et billets.","duree":"3-10 jours"},
+      {"id":"it_e6","titre":"Permesso di soggiorno","description":"Demander le titre de sejour apres arrivee en Italie.","duree":"1-4 semaines"}
+    ],
+    "documentsRequis": ["Passeport","Admission","Preuve de ressources","Assurance","Logement","Photos"],
+    "liensOfficiels": ["https://vistoperitalia.esteri.it/","https://www.esteri.it/","https://www.universitaly.it/"],
+    "dureeEstimee": "2 a 4 mois"
+  }
+]

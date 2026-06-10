@@ -1,0 +1,271 @@
+[
+  {
+    "id": "visa_001",
+    "pays": "France",
+    "type_visa": "Visa long sejour etudiant (VLS-TS)",
+    "frais_dossier_visa": {
+      "eur": 99,
+      "dzd": 14850,
+      "not_sure": true
+    },
+    "frais_traduction_documents_dzd": 15000,
+    "frais_apostille_dzd": null,
+    "frais_demande_en_ligne_dzd": 0,
+    "frais_rendez_vous_biometrique_dzd": null,
+    "frais_assurance_maladie_obligatoire_eur": null,
+    "frais_assurance_maladie_obligatoire_dzd": null,
+    "delai_moyen_obtention_jours": null,
+    "site_officiel_postuler": "https://france-visas.gouv.fr/web/france-visas/etudiant",
+    "documents_obligatoires": [
+      "Passeport valide",
+      "Admission ou preinscription",
+      "Ressources financieres",
+      "Justificatif hebergement",
+      "Assurance"
+    ],
+    "source_name": "France-Visas",
+    "source_url": "https://france-visas.gouv.fr/web/france-visas/etudiant",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "frais_dossier_visa",
+        "frais_apostille_dzd",
+        "frais_rendez_vous_biometrique_dzd",
+        "delai_moyen_obtention_jours"
+      ],
+      "note": "France-Visas indique souvent 50 EUR ou 99 EUR selon procedure/pays."
+    }
+  },
+  {
+    "id": "visa_002",
+    "pays": "Canada",
+    "type_visa": "Study Permit",
+    "frais_dossier_visa": {
+      "eur": 103,
+      "dzd": 15450,
+      "not_sure": true
+    },
+    "frais_traduction_documents_dzd": 18000,
+    "frais_apostille_dzd": null,
+    "frais_demande_en_ligne_dzd": 0,
+    "frais_rendez_vous_biometrique_dzd": 8500,
+    "frais_assurance_maladie_obligatoire_eur": null,
+    "frais_assurance_maladie_obligatoire_dzd": null,
+    "delai_moyen_obtention_jours": null,
+    "site_officiel_postuler": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/apply.html",
+    "documents_obligatoires": [
+      "Passeport",
+      "Lettre d admission",
+      "Preuve de fonds",
+      "Photo et biometrie",
+      "Lettre d explication (selon cas)"
+    ],
+    "source_name": "IRCC Canada",
+    "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/apply.html",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["frais_dossier_visa", "frais_rendez_vous_biometrique_dzd", "delai_moyen_obtention_jours"],
+      "note": "Frais IRCC officiels en CAD (150 CAD + biometrie 85 CAD); conversion EUR/DZD estimee."
+    }
+  },
+  {
+    "id": "visa_003",
+    "pays": "Turquie",
+    "type_visa": "Student Visa",
+    "frais_dossier_visa": {
+      "eur": null,
+      "dzd": null,
+      "not_sure": true
+    },
+    "frais_traduction_documents_dzd": 12000,
+    "frais_apostille_dzd": null,
+    "frais_demande_en_ligne_dzd": 0,
+    "frais_rendez_vous_biometrique_dzd": null,
+    "frais_assurance_maladie_obligatoire_eur": null,
+    "frais_assurance_maladie_obligatoire_dzd": null,
+    "delai_moyen_obtention_jours": null,
+    "site_officiel_postuler": "http://algiers.emb.mfa.gov.tr",
+    "documents_obligatoires": [
+      "Passeport",
+      "Lettre d admission universite turque",
+      "Preuve financiere",
+      "Photos",
+      "Formulaire consulaire"
+    ],
+    "source_name": "Turkish Embassy (Algiers)",
+    "source_url": "http://algiers.emb.mfa.gov.tr",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["frais_dossier_visa", "biometrie", "assurance", "delai_moyen_obtention_jours"],
+      "note": "Le montant exact n est pas publie clairement dans la source collecte."
+    }
+  },
+  {
+    "id": "visa_004",
+    "pays": "Allemagne",
+    "type_visa": "National Visa (Etudes, >90 jours)",
+    "frais_dossier_visa": {
+      "eur": 75,
+      "dzd": 11250,
+      "not_sure": true
+    },
+    "frais_traduction_documents_dzd": 16000,
+    "frais_apostille_dzd": null,
+    "frais_demande_en_ligne_dzd": 0,
+    "frais_rendez_vous_biometrique_dzd": null,
+    "frais_assurance_maladie_obligatoire_eur": 120,
+    "frais_assurance_maladie_obligatoire_dzd": 18000,
+    "delai_moyen_obtention_jours": null,
+    "site_officiel_postuler": "https://www.auswaertiges-amt.de/en/visa-service/-/215870",
+    "documents_obligatoires": [
+      "Passeport",
+      "Admission universitaire",
+      "Preuve de financement (ex. blocked account)",
+      "Assurance sante",
+      "Formulaire visa national"
+    ],
+    "source_name": "Federal Foreign Office Germany",
+    "source_url": "https://www.auswaertiges-amt.de/en/visa-service/-/215870",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["frais_assurance_maladie_obligatoire_eur", "delai_moyen_obtention_jours"],
+      "note": "Frais visa 75 EUR confirme; autres frais dependent du prestataire et de l assureur."
+    }
+  },
+  {
+    "id": "visa_005",
+    "pays": "Italie",
+    "type_visa": "National Study Visa (Type D)",
+    "frais_dossier_visa": {
+      "eur": null,
+      "dzd": null,
+      "not_sure": true
+    },
+    "frais_traduction_documents_dzd": 15000,
+    "frais_apostille_dzd": null,
+    "frais_demande_en_ligne_dzd": 0,
+    "frais_rendez_vous_biometrique_dzd": null,
+    "frais_assurance_maladie_obligatoire_eur": null,
+    "frais_assurance_maladie_obligatoire_dzd": null,
+    "delai_moyen_obtention_jours": null,
+    "site_officiel_postuler": "https://vistoperitalia.esteri.it",
+    "documents_obligatoires": [
+      "Passeport",
+      "Admission ou pre-inscription",
+      "Preuve de ressources",
+      "Logement",
+      "Assurance"
+    ],
+    "source_name": "Visto per Italia",
+    "source_url": "https://vistoperitalia.esteri.it",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["frais_dossier_visa", "frais_biometriques", "delai_moyen_obtention_jours"],
+      "note": "Les sources collectées ne donnent pas un tarif consulaire unique clair."
+    }
+  },
+  {
+    "id": "visa_006",
+    "pays": "Espagne",
+    "type_visa": "Visado de estudios (long sejour)",
+    "frais_dossier_visa": {
+      "eur": null,
+      "dzd": null,
+      "not_sure": true
+    },
+    "frais_traduction_documents_dzd": 15000,
+    "frais_apostille_dzd": null,
+    "frais_demande_en_ligne_dzd": 0,
+    "frais_rendez_vous_biometrique_dzd": null,
+    "frais_assurance_maladie_obligatoire_eur": null,
+    "frais_assurance_maladie_obligatoire_dzd": null,
+    "delai_moyen_obtention_jours": null,
+    "site_officiel_postuler": "https://www.exteriores.gob.es/Embajadas/nuevadelhi/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx",
+    "documents_obligatoires": [
+      "Passeport",
+      "Admission centre d etudes",
+      "Preuve financiere",
+      "Casier judiciaire (selon duree)",
+      "Assurance maladie"
+    ],
+    "source_name": "Ministerio de Asuntos Exteriores de Espana",
+    "source_url": "https://www.exteriores.gob.es",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["frais_dossier_visa", "delai_moyen_obtention_jours", "frais_biometriques"],
+      "note": "Le montant exact varie souvent selon le consulat."
+    }
+  },
+  {
+    "id": "visa_007",
+    "pays": "Malaisie",
+    "type_visa": "Student Pass",
+    "frais_dossier_visa": {
+      "eur": 13,
+      "dzd": 1950,
+      "not_sure": true
+    },
+    "frais_traduction_documents_dzd": 12000,
+    "frais_apostille_dzd": null,
+    "frais_demande_en_ligne_dzd": 5000,
+    "frais_rendez_vous_biometrique_dzd": null,
+    "frais_assurance_maladie_obligatoire_eur": 100,
+    "frais_assurance_maladie_obligatoire_dzd": 15000,
+    "delai_moyen_obtention_jours": null,
+    "site_officiel_postuler": "https://visa.educationmalaysia.gov.my/student-visa/calculate-application-fees",
+    "documents_obligatoires": [
+      "Passeport",
+      "Offer letter universite",
+      "Dossier EMGS",
+      "Examen medical",
+      "Assurance"
+    ],
+    "source_name": "EMGS Malaysia",
+    "source_url": "https://visa.educationmalaysia.gov.my/student-visa/calculate-application-fees",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["frais_dossier_visa", "frais_demande_en_ligne_dzd", "delai_moyen_obtention_jours"],
+      "note": "Le total depend du type d etablissement, nationalite et options (eVAL, i-Kad, medical, assurance)."
+    }
+  },
+  {
+    "id": "visa_008",
+    "pays": "Chine",
+    "type_visa": "Visa etudiant X1/X2",
+    "frais_dossier_visa": {
+      "eur": 14,
+      "dzd": 2100,
+      "not_sure": true
+    },
+    "frais_traduction_documents_dzd": 12000,
+    "frais_apostille_dzd": null,
+    "frais_demande_en_ligne_dzd": 0,
+    "frais_rendez_vous_biometrique_dzd": null,
+    "frais_assurance_maladie_obligatoire_eur": null,
+    "frais_assurance_maladie_obligatoire_dzd": null,
+    "delai_moyen_obtention_jours": null,
+    "site_officiel_postuler": "https://bio.visaforchina.cn/ALG3_EN/qianzhengyewu/jichuzhishi/feiyongbiaozhunjishixian",
+    "documents_obligatoires": [
+      "Passeport",
+      "Admission universite chinoise",
+      "Formulaire visa",
+      "JW201/JW202 (selon cas)",
+      "Photos"
+    ],
+    "source_name": "Chinese Visa Application Service Center (Algiers)",
+    "source_url": "https://bio.visaforchina.cn/ALG3_EN/qianzhengyewu/jichuzhishi/feiyongbiaozhunjishixian",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["categorie exacte X1/X2 en grille tarif", "service_fees_additionnels", "delai_moyen_obtention_jours"],
+      "note": "Les frais service CVASC et taxe s ajoutent au tarif consulaire."
+    }
+  }
+]

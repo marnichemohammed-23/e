@@ -1,0 +1,192 @@
+[
+  {
+    "wilaya": "Alger",
+    "latitude": 36.7538,
+    "longitude": 3.0588,
+    "agences": [
+      {
+        "nom": "All Ways Travel",
+        "latitude": null,
+        "longitude": null,
+        "openstreetmap_url": null,
+        "source_url": "https://www.pagesjaunes-dz.com/Companies/detail/428e1817e8793512fe9a6cfdf20d979b/all-ways-travel"
+      },
+      {
+        "nom": "Mili Voyages Algerie",
+        "latitude": 36.7635141,
+        "longitude": 3.047068,
+        "openstreetmap_url": "https://www.openstreetmap.org/?mlat=36.7635141&mlon=3.047068#map=16/36.7635141/3.047068",
+        "source_url": "https://www.pagesjaunes-dz.com/Companies/detail/f3633408adc4dc477955b2eca4c4c9af/mili-voyages-algerie"
+      },
+      {
+        "nom": "Najah Travel Agency",
+        "latitude": null,
+        "longitude": null,
+        "openstreetmap_url": null,
+        "source_url": "https://pagesjaunes-dz.com/Companies/detail/9c2e9e7eaffffd9a35a9f6112689705e/najah-travel-agency"
+      }
+    ],
+    "source_name": "OpenStreetMap + annuaires publics",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Coordonnees wilaya = capitale; avis Google indisponibles en mode gratuit."
+    }
+  },
+  {
+    "wilaya": "Oran",
+    "latitude": 35.6971,
+    "longitude": -0.6308,
+    "agences": [
+      {
+        "nom": "Oran Voyages",
+        "latitude": null,
+        "longitude": null,
+        "openstreetmap_url": null,
+        "source_url": "https://www.pagesjaunes-dz.com/Companies/detail/cfae31c0ae24e669e92ed186beb97a6a/oran-voyages"
+      },
+      {
+        "nom": "Azur Voyages",
+        "latitude": null,
+        "longitude": null,
+        "openstreetmap_url": null,
+        "source_url": "https://www.pagesjaunes-dz.com/Companies/detail/e2db9854743a9d06e5758a875566c031/azur-voyages"
+      },
+      {
+        "nom": "TVA Touring Voyages Algerie",
+        "latitude": 35.6984988,
+        "longitude": -0.6340124,
+        "openstreetmap_url": "https://www.openstreetmap.org/?mlat=35.6984988&mlon=-0.6340124#map=16/35.6984988/-0.6340124",
+        "source_url": "https://www.pagesjaunes-dz.com/index.php?zone_quoi=TOURING+VOYAGE+A"
+      }
+    ],
+    "source_name": "OpenStreetMap + annuaires publics",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Coordonnees wilaya = capitale; avis Google indisponibles en mode gratuit."
+    }
+  },
+  {
+    "wilaya": "Constantine",
+    "latitude": 36.365,
+    "longitude": 6.6147,
+    "agences": [
+      {
+        "nom": "Lotus Travel",
+        "latitude": 36.2574057,
+        "longitude": 6.6104601,
+        "openstreetmap_url": "https://www.openstreetmap.org/?mlat=36.2574057&mlon=6.6104601#map=16/36.2574057/6.6104601",
+        "source_url": "https://www.pagesjaunes-dz.com/Companies/detail/32b70cbf3db8cc547c5b10ac5a1430a1/lotus-travel"
+      },
+      {
+        "nom": "Alfa Tour",
+        "latitude": null,
+        "longitude": null,
+        "openstreetmap_url": null,
+        "source_url": "http://voyage-dz.com/constantine.html"
+      },
+      {
+        "nom": "Bridge Travel",
+        "latitude": null,
+        "longitude": null,
+        "openstreetmap_url": null,
+        "source_url": "http://voyage-dz.com/constantine.html"
+      }
+    ],
+    "source_name": "OpenStreetMap + annuaires publics",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Coordonnees wilaya = capitale; avis Google indisponibles en mode gratuit."
+    }
+  },
+  {
+    "wilaya": "Annaba",
+    "latitude": 36.9,
+    "longitude": 7.7667,
+    "agences": [
+      {
+        "nom": "La Bonoise Voyages",
+        "latitude": null,
+        "longitude": null,
+        "openstreetmap_url": null,
+        "source_url": "https://www.pagesjaunes-dz.com/Companies/detail/a997cf1c36a311b07fecfa375c7ab8ac/la-bonoise-voyages"
+      },
+      {
+        "nom": "Hyppone Tours",
+        "latitude": null,
+        "longitude": null,
+        "openstreetmap_url": null,
+        "source_url": "https://www.pagesjaunes-dz.com/Companies?page=1&zone_ou=&zone_qui=&zone_quoi=Voyages"
+      },
+      {
+        "nom": "Lyes Tours",
+        "latitude": 36.8982165,
+        "longitude": 7.7549272,
+        "openstreetmap_url": "https://www.openstreetmap.org/?mlat=36.8982165&mlon=7.7549272#map=16/36.8982165/7.7549272",
+        "source_url": "https://www.pagesmaghreb.com/entreprise/lyes-tours-171887/annaba-5/algerie"
+      }
+    ],
+    "source_name": "OpenStreetMap + annuaires publics",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Coordonnees wilaya = capitale; avis Google indisponibles en mode gratuit."
+    }
+  },
+  {
+    "wilaya": "Setif",
+    "latitude": 36.1911,
+    "longitude": 5.4137,
+    "agences": [
+      {
+        "nom": "Agence Zoghbi Voyages",
+        "latitude": null,
+        "longitude": null,
+        "openstreetmap_url": null,
+        "source_url": "https://www.pagesjaunes-dz.com/Companies/detail/1d5e5caf9967e1e78c82cb7ef63f0e40/agence-zoghbi-voyages"
+      },
+      {
+        "nom": "Costa Voyages",
+        "latitude": null,
+        "longitude": null,
+        "openstreetmap_url": null,
+        "source_url": "https://www.pagesjaunes-dz.com/Companies/detail/9f53e3b12dfa5dfb235155b484f551c9/costa-voyages"
+      },
+      {
+        "nom": "Anissa Tours",
+        "latitude": null,
+        "longitude": null,
+        "openstreetmap_url": null,
+        "source_url": "https://www.pagesjaunes-dz.com/Companies/detail/598e5f90c19a8a358922e7d7f9f9e726/anissa-tours"
+      }
+    ],
+    "source_name": "OpenStreetMap + annuaires publics",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Coordonnees wilaya = capitale; avis Google indisponibles en mode gratuit."
+    }
+  }
+]

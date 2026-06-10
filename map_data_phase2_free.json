@@ -1,0 +1,512 @@
+[
+  {
+    "wilaya": "Alger",
+    "latitude": 36.7538,
+    "longitude": 3.0588,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Oran",
+    "latitude": 35.6971,
+    "longitude": -0.6308,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Constantine",
+    "latitude": 36.365,
+    "longitude": 6.6147,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Annaba",
+    "latitude": 36.9,
+    "longitude": 7.7667,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Blida",
+    "latitude": 36.47,
+    "longitude": 2.8287,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Setif",
+    "latitude": 36.1911,
+    "longitude": 5.4137,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Tizi Ouzou",
+    "latitude": 36.7169,
+    "longitude": 4.0497,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Bejaia",
+    "latitude": 36.7525,
+    "longitude": 5.0843,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Tlemcen",
+    "latitude": 34.8783,
+    "longitude": -1.315,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Mostaganem",
+    "latitude": 35.9311,
+    "longitude": 0.0892,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Skikda",
+    "latitude": 36.8762,
+    "longitude": 6.9092,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Medea",
+    "latitude": 36.2642,
+    "longitude": 2.7539,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Bordj Bou Arreridj",
+    "latitude": 36.0732,
+    "longitude": 4.7611,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Batna",
+    "latitude": 35.5559,
+    "longitude": 6.1741,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Biskra",
+    "latitude": 34.8504,
+    "longitude": 5.7281,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Djelfa",
+    "latitude": 34.6728,
+    "longitude": 3.263,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Sidi Bel Abbes",
+    "latitude": 35.1899,
+    "longitude": -0.6308,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Mascara",
+    "latitude": 35.3989,
+    "longitude": 0.1406,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Chlef",
+    "latitude": 36.1653,
+    "longitude": 1.3345,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Relizane",
+    "latitude": 35.7373,
+    "longitude": 0.5559,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Bouira",
+    "latitude": 36.3697,
+    "longitude": 3.902,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Boumerdes",
+    "latitude": 36.7664,
+    "longitude": 3.4772,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "El Tarf",
+    "latitude": 36.7672,
+    "longitude": 8.3138,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Guelma",
+    "latitude": 36.4621,
+    "longitude": 7.4334,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Souk Ahras",
+    "latitude": 36.2864,
+    "longitude": 7.9511,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Jijel",
+    "latitude": 36.821,
+    "longitude": 5.766,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Mila",
+    "latitude": 36.4514,
+    "longitude": 6.2644,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Khenchela",
+    "latitude": 35.4269,
+    "longitude": 7.1463,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Tebessa",
+    "latitude": 35.4042,
+    "longitude": 8.1241,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  },
+  {
+    "wilaya": "Saida",
+    "latitude": 34.8303,
+    "longitude": 0.1517,
+    "agences": [],
+    "source_name": "OpenStreetMap (Overpass + Nominatim)",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "agences",
+        "google_rating",
+        "google_reviews_total"
+      ],
+      "note": "Aucune agence detectee via sources OSM pour cette wilaya avec ce filtre."
+    }
+  }
+]

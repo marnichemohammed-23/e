@@ -1,0 +1,4002 @@
+[
+  {
+    "id": "job_001",
+    "pays": "France",
+    "domaine_etude": "Informatique/IA",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 45600.0,
+      "montant_dzd": 6840000.0
+    },
+    "taux_emploi_apres_diplome_pct": 82.0,
+    "delai_moyen_trouver_emploi_mois": 4.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "964 heures/an"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Capgemini",
+      "Sanofi",
+      "Vinci"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.indeed.fr",
+      "https://www.apec.fr",
+      "https://www.welcometothejungle.com/fr"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_002",
+    "pays": "France",
+    "domaine_etude": "Medecine",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 43700.0,
+      "montant_dzd": 6555000.0
+    },
+    "taux_emploi_apres_diplome_pct": 82.0,
+    "delai_moyen_trouver_emploi_mois": 4.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "964 heures/an"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Dassault Systemes",
+      "BNP Paribas",
+      "Thales"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.indeed.fr",
+      "https://www.apec.fr",
+      "https://www.welcometothejungle.com/fr"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_003",
+    "pays": "France",
+    "domaine_etude": "Genie civil",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 38000.0,
+      "montant_dzd": 5700000.0
+    },
+    "taux_emploi_apres_diplome_pct": 82.0,
+    "delai_moyen_trouver_emploi_mois": 4.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "964 heures/an"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Sanofi",
+      "Vinci",
+      "Capgemini"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.indeed.fr",
+      "https://www.apec.fr",
+      "https://www.welcometothejungle.com/fr"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_004",
+    "pays": "France",
+    "domaine_etude": "Droit",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 36100.0,
+      "montant_dzd": 5415000.0
+    },
+    "taux_emploi_apres_diplome_pct": 82.0,
+    "delai_moyen_trouver_emploi_mois": 4.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "964 heures/an"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "BNP Paribas",
+      "Thales",
+      "Dassault Systemes"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.indeed.fr",
+      "https://www.apec.fr",
+      "https://www.welcometothejungle.com/fr"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_005",
+    "pays": "France",
+    "domaine_etude": "Economie/Finance",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 41800.0,
+      "montant_dzd": 6270000.0
+    },
+    "taux_emploi_apres_diplome_pct": 82.0,
+    "delai_moyen_trouver_emploi_mois": 4.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "964 heures/an"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Vinci",
+      "Capgemini",
+      "Sanofi"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.indeed.fr",
+      "https://www.apec.fr",
+      "https://www.welcometothejungle.com/fr"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_006",
+    "pays": "France",
+    "domaine_etude": "Architecture",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 34960.0,
+      "montant_dzd": 5244000.0
+    },
+    "taux_emploi_apres_diplome_pct": 82.0,
+    "delai_moyen_trouver_emploi_mois": 4.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "964 heures/an"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Thales",
+      "Dassault Systemes",
+      "BNP Paribas"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.indeed.fr",
+      "https://www.apec.fr",
+      "https://www.welcometothejungle.com/fr"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_007",
+    "pays": "France",
+    "domaine_etude": "Pharmacie",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 39900.0,
+      "montant_dzd": 5985000.0
+    },
+    "taux_emploi_apres_diplome_pct": 82.0,
+    "delai_moyen_trouver_emploi_mois": 4.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "964 heures/an"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Capgemini",
+      "Sanofi",
+      "Vinci"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.indeed.fr",
+      "https://www.apec.fr",
+      "https://www.welcometothejungle.com/fr"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_008",
+    "pays": "France",
+    "domaine_etude": "Electronique",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 41040.0,
+      "montant_dzd": 6156000.0
+    },
+    "taux_emploi_apres_diplome_pct": 82.0,
+    "delai_moyen_trouver_emploi_mois": 4.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "964 heures/an"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Dassault Systemes",
+      "BNP Paribas",
+      "Thales"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.indeed.fr",
+      "https://www.apec.fr",
+      "https://www.welcometothejungle.com/fr"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_009",
+    "pays": "France",
+    "domaine_etude": "Mecanique",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 38000.0,
+      "montant_dzd": 5700000.0
+    },
+    "taux_emploi_apres_diplome_pct": 82.0,
+    "delai_moyen_trouver_emploi_mois": 4.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "964 heures/an"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Sanofi",
+      "Vinci",
+      "Capgemini"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.indeed.fr",
+      "https://www.apec.fr",
+      "https://www.welcometothejungle.com/fr"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_010",
+    "pays": "France",
+    "domaine_etude": "Biologie",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 35340.0,
+      "montant_dzd": 5301000.0
+    },
+    "taux_emploi_apres_diplome_pct": 82.0,
+    "delai_moyen_trouver_emploi_mois": 4.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "964 heures/an"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "BNP Paribas",
+      "Thales",
+      "Dassault Systemes"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.indeed.fr",
+      "https://www.apec.fr",
+      "https://www.welcometothejungle.com/fr"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_011",
+    "pays": "Canada",
+    "domaine_etude": "Informatique/IA",
+    "salaire_annuel_debutant": {
+      "devise": "CAD",
+      "montant_local": 81600.0,
+      "montant_dzd": 8323200.0
+    },
+    "taux_emploi_apres_diplome_pct": 85.0,
+    "delai_moyen_trouver_emploi_mois": 3.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "24h/semaine (hors campus sans limite)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 36,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 2
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "TELUS",
+      "Shopify",
+      "RBC"
+    ],
+    "sites_emploi_locaux": [
+      "https://ca.indeed.com",
+      "https://www.jobbank.gc.ca",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_012",
+    "pays": "Canada",
+    "domaine_etude": "Medecine",
+    "salaire_annuel_debutant": {
+      "devise": "CAD",
+      "montant_local": 78200.0,
+      "montant_dzd": 7976400.0
+    },
+    "taux_emploi_apres_diplome_pct": 85.0,
+    "delai_moyen_trouver_emploi_mois": 3.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "24h/semaine (hors campus sans limite)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 36,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 2
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "CAE",
+      "Bombardier",
+      "Suncor"
+    ],
+    "sites_emploi_locaux": [
+      "https://ca.indeed.com",
+      "https://www.jobbank.gc.ca",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_013",
+    "pays": "Canada",
+    "domaine_etude": "Genie civil",
+    "salaire_annuel_debutant": {
+      "devise": "CAD",
+      "montant_local": 68000.0,
+      "montant_dzd": 6936000.0
+    },
+    "taux_emploi_apres_diplome_pct": 85.0,
+    "delai_moyen_trouver_emploi_mois": 3.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "24h/semaine (hors campus sans limite)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 36,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 2
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Shopify",
+      "RBC",
+      "TELUS"
+    ],
+    "sites_emploi_locaux": [
+      "https://ca.indeed.com",
+      "https://www.jobbank.gc.ca",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_014",
+    "pays": "Canada",
+    "domaine_etude": "Droit",
+    "salaire_annuel_debutant": {
+      "devise": "CAD",
+      "montant_local": 64600.0,
+      "montant_dzd": 6589200.0
+    },
+    "taux_emploi_apres_diplome_pct": 85.0,
+    "delai_moyen_trouver_emploi_mois": 3.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "24h/semaine (hors campus sans limite)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 36,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 2
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Bombardier",
+      "Suncor",
+      "CAE"
+    ],
+    "sites_emploi_locaux": [
+      "https://ca.indeed.com",
+      "https://www.jobbank.gc.ca",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_015",
+    "pays": "Canada",
+    "domaine_etude": "Economie/Finance",
+    "salaire_annuel_debutant": {
+      "devise": "CAD",
+      "montant_local": 74800.0,
+      "montant_dzd": 7629600.0
+    },
+    "taux_emploi_apres_diplome_pct": 85.0,
+    "delai_moyen_trouver_emploi_mois": 3.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "24h/semaine (hors campus sans limite)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 36,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 2
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "RBC",
+      "TELUS",
+      "Shopify"
+    ],
+    "sites_emploi_locaux": [
+      "https://ca.indeed.com",
+      "https://www.jobbank.gc.ca",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_016",
+    "pays": "Canada",
+    "domaine_etude": "Architecture",
+    "salaire_annuel_debutant": {
+      "devise": "CAD",
+      "montant_local": 62560.0,
+      "montant_dzd": 6381120.0
+    },
+    "taux_emploi_apres_diplome_pct": 85.0,
+    "delai_moyen_trouver_emploi_mois": 3.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "24h/semaine (hors campus sans limite)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 36,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 2
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Suncor",
+      "CAE",
+      "Bombardier"
+    ],
+    "sites_emploi_locaux": [
+      "https://ca.indeed.com",
+      "https://www.jobbank.gc.ca",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_017",
+    "pays": "Canada",
+    "domaine_etude": "Pharmacie",
+    "salaire_annuel_debutant": {
+      "devise": "CAD",
+      "montant_local": 71400.0,
+      "montant_dzd": 7282800.0
+    },
+    "taux_emploi_apres_diplome_pct": 85.0,
+    "delai_moyen_trouver_emploi_mois": 3.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "24h/semaine (hors campus sans limite)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 36,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 2
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "TELUS",
+      "Shopify",
+      "RBC"
+    ],
+    "sites_emploi_locaux": [
+      "https://ca.indeed.com",
+      "https://www.jobbank.gc.ca",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_018",
+    "pays": "Canada",
+    "domaine_etude": "Electronique",
+    "salaire_annuel_debutant": {
+      "devise": "CAD",
+      "montant_local": 73440.0,
+      "montant_dzd": 7490880.0
+    },
+    "taux_emploi_apres_diplome_pct": 85.0,
+    "delai_moyen_trouver_emploi_mois": 3.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "24h/semaine (hors campus sans limite)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 36,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 2
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "CAE",
+      "Bombardier",
+      "Suncor"
+    ],
+    "sites_emploi_locaux": [
+      "https://ca.indeed.com",
+      "https://www.jobbank.gc.ca",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_019",
+    "pays": "Canada",
+    "domaine_etude": "Mecanique",
+    "salaire_annuel_debutant": {
+      "devise": "CAD",
+      "montant_local": 68000.0,
+      "montant_dzd": 6936000.0
+    },
+    "taux_emploi_apres_diplome_pct": 85.0,
+    "delai_moyen_trouver_emploi_mois": 3.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "24h/semaine (hors campus sans limite)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 36,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 2
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Shopify",
+      "RBC",
+      "TELUS"
+    ],
+    "sites_emploi_locaux": [
+      "https://ca.indeed.com",
+      "https://www.jobbank.gc.ca",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_020",
+    "pays": "Canada",
+    "domaine_etude": "Biologie",
+    "salaire_annuel_debutant": {
+      "devise": "CAD",
+      "montant_local": 63240.0,
+      "montant_dzd": 6450480.0
+    },
+    "taux_emploi_apres_diplome_pct": 85.0,
+    "delai_moyen_trouver_emploi_mois": 3.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "24h/semaine (hors campus sans limite)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 36,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 2
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Bombardier",
+      "Suncor",
+      "CAE"
+    ],
+    "sites_emploi_locaux": [
+      "https://ca.indeed.com",
+      "https://www.jobbank.gc.ca",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_021",
+    "pays": "Turquie",
+    "domaine_etude": "Informatique/IA",
+    "salaire_annuel_debutant": {
+      "devise": "TRY",
+      "montant_local": 504000.0,
+      "montant_dzd": 2368800.0
+    },
+    "taux_emploi_apres_diplome_pct": 70.0,
+    "delai_moyen_trouver_emploi_mois": 5.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "24h/semaine (undergrad apres 1ere annee)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 8
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Arcelik",
+      "Trendyol",
+      "Turkcell"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.kariyer.net",
+      "https://www.linkedin.com/jobs",
+      "https://www.secretcv.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_022",
+    "pays": "Turquie",
+    "domaine_etude": "Medecine",
+    "salaire_annuel_debutant": {
+      "devise": "TRY",
+      "montant_local": 483000.0,
+      "montant_dzd": 2270100.0
+    },
+    "taux_emploi_apres_diplome_pct": 70.0,
+    "delai_moyen_trouver_emploi_mois": 5.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "24h/semaine (undergrad apres 1ere annee)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 8
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Turkish Airlines",
+      "Sisecam",
+      "ASELSAN"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.kariyer.net",
+      "https://www.linkedin.com/jobs",
+      "https://www.secretcv.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_023",
+    "pays": "Turquie",
+    "domaine_etude": "Genie civil",
+    "salaire_annuel_debutant": {
+      "devise": "TRY",
+      "montant_local": 420000.0,
+      "montant_dzd": 1974000.0
+    },
+    "taux_emploi_apres_diplome_pct": 70.0,
+    "delai_moyen_trouver_emploi_mois": 5.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "24h/semaine (undergrad apres 1ere annee)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 8
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Trendyol",
+      "Turkcell",
+      "Arcelik"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.kariyer.net",
+      "https://www.linkedin.com/jobs",
+      "https://www.secretcv.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_024",
+    "pays": "Turquie",
+    "domaine_etude": "Droit",
+    "salaire_annuel_debutant": {
+      "devise": "TRY",
+      "montant_local": 399000.0,
+      "montant_dzd": 1875300.0
+    },
+    "taux_emploi_apres_diplome_pct": 70.0,
+    "delai_moyen_trouver_emploi_mois": 5.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "24h/semaine (undergrad apres 1ere annee)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 8
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Sisecam",
+      "ASELSAN",
+      "Turkish Airlines"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.kariyer.net",
+      "https://www.linkedin.com/jobs",
+      "https://www.secretcv.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_025",
+    "pays": "Turquie",
+    "domaine_etude": "Economie/Finance",
+    "salaire_annuel_debutant": {
+      "devise": "TRY",
+      "montant_local": 462000.0,
+      "montant_dzd": 2171400.0
+    },
+    "taux_emploi_apres_diplome_pct": 70.0,
+    "delai_moyen_trouver_emploi_mois": 5.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "24h/semaine (undergrad apres 1ere annee)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 8
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Turkcell",
+      "Arcelik",
+      "Trendyol"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.kariyer.net",
+      "https://www.linkedin.com/jobs",
+      "https://www.secretcv.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_026",
+    "pays": "Turquie",
+    "domaine_etude": "Architecture",
+    "salaire_annuel_debutant": {
+      "devise": "TRY",
+      "montant_local": 386400.0,
+      "montant_dzd": 1816080.0
+    },
+    "taux_emploi_apres_diplome_pct": 70.0,
+    "delai_moyen_trouver_emploi_mois": 5.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "24h/semaine (undergrad apres 1ere annee)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 8
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "ASELSAN",
+      "Turkish Airlines",
+      "Sisecam"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.kariyer.net",
+      "https://www.linkedin.com/jobs",
+      "https://www.secretcv.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_027",
+    "pays": "Turquie",
+    "domaine_etude": "Pharmacie",
+    "salaire_annuel_debutant": {
+      "devise": "TRY",
+      "montant_local": 441000.0,
+      "montant_dzd": 2072700.0
+    },
+    "taux_emploi_apres_diplome_pct": 70.0,
+    "delai_moyen_trouver_emploi_mois": 5.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "24h/semaine (undergrad apres 1ere annee)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 8
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Arcelik",
+      "Trendyol",
+      "Turkcell"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.kariyer.net",
+      "https://www.linkedin.com/jobs",
+      "https://www.secretcv.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_028",
+    "pays": "Turquie",
+    "domaine_etude": "Electronique",
+    "salaire_annuel_debutant": {
+      "devise": "TRY",
+      "montant_local": 453600.0,
+      "montant_dzd": 2131920.0
+    },
+    "taux_emploi_apres_diplome_pct": 70.0,
+    "delai_moyen_trouver_emploi_mois": 5.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "24h/semaine (undergrad apres 1ere annee)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 8
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Turkish Airlines",
+      "Sisecam",
+      "ASELSAN"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.kariyer.net",
+      "https://www.linkedin.com/jobs",
+      "https://www.secretcv.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_029",
+    "pays": "Turquie",
+    "domaine_etude": "Mecanique",
+    "salaire_annuel_debutant": {
+      "devise": "TRY",
+      "montant_local": 420000.0,
+      "montant_dzd": 1974000.0
+    },
+    "taux_emploi_apres_diplome_pct": 70.0,
+    "delai_moyen_trouver_emploi_mois": 5.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "24h/semaine (undergrad apres 1ere annee)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 8
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Trendyol",
+      "Turkcell",
+      "Arcelik"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.kariyer.net",
+      "https://www.linkedin.com/jobs",
+      "https://www.secretcv.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_030",
+    "pays": "Turquie",
+    "domaine_etude": "Biologie",
+    "salaire_annuel_debutant": {
+      "devise": "TRY",
+      "montant_local": 390600.0,
+      "montant_dzd": 1835820.0
+    },
+    "taux_emploi_apres_diplome_pct": 70.0,
+    "delai_moyen_trouver_emploi_mois": 5.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "24h/semaine (undergrad apres 1ere annee)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 8
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Sisecam",
+      "ASELSAN",
+      "Turkish Airlines"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.kariyer.net",
+      "https://www.linkedin.com/jobs",
+      "https://www.secretcv.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_031",
+    "pays": "Allemagne",
+    "domaine_etude": "Informatique/IA",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 55200.0,
+      "montant_dzd": 8280000.0
+    },
+    "taux_emploi_apres_diplome_pct": 91.0,
+    "delai_moyen_trouver_emploi_mois": 3.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "140 jours pleins/280 demi-jours"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 18,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Siemens",
+      "SAP",
+      "BMW"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.stepstone.de",
+      "https://de.indeed.com",
+      "https://www.make-it-in-germany.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_032",
+    "pays": "Allemagne",
+    "domaine_etude": "Medecine",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 52900.0,
+      "montant_dzd": 7935000.0
+    },
+    "taux_emploi_apres_diplome_pct": 91.0,
+    "delai_moyen_trouver_emploi_mois": 3.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "140 jours pleins/280 demi-jours"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 18,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Bosch",
+      "Bayer",
+      "Deutsche Bank"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.stepstone.de",
+      "https://de.indeed.com",
+      "https://www.make-it-in-germany.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_033",
+    "pays": "Allemagne",
+    "domaine_etude": "Genie civil",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 46000.0,
+      "montant_dzd": 6900000.0
+    },
+    "taux_emploi_apres_diplome_pct": 91.0,
+    "delai_moyen_trouver_emploi_mois": 3.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "140 jours pleins/280 demi-jours"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 18,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "SAP",
+      "BMW",
+      "Siemens"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.stepstone.de",
+      "https://de.indeed.com",
+      "https://www.make-it-in-germany.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_034",
+    "pays": "Allemagne",
+    "domaine_etude": "Droit",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 43700.0,
+      "montant_dzd": 6555000.0
+    },
+    "taux_emploi_apres_diplome_pct": 91.0,
+    "delai_moyen_trouver_emploi_mois": 3.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "140 jours pleins/280 demi-jours"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 18,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Bayer",
+      "Deutsche Bank",
+      "Bosch"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.stepstone.de",
+      "https://de.indeed.com",
+      "https://www.make-it-in-germany.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_035",
+    "pays": "Allemagne",
+    "domaine_etude": "Economie/Finance",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 50600.0,
+      "montant_dzd": 7590000.0
+    },
+    "taux_emploi_apres_diplome_pct": 91.0,
+    "delai_moyen_trouver_emploi_mois": 3.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "140 jours pleins/280 demi-jours"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 18,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "BMW",
+      "Siemens",
+      "SAP"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.stepstone.de",
+      "https://de.indeed.com",
+      "https://www.make-it-in-germany.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_036",
+    "pays": "Allemagne",
+    "domaine_etude": "Architecture",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 42320.0,
+      "montant_dzd": 6348000.0
+    },
+    "taux_emploi_apres_diplome_pct": 91.0,
+    "delai_moyen_trouver_emploi_mois": 3.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "140 jours pleins/280 demi-jours"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 18,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Deutsche Bank",
+      "Bosch",
+      "Bayer"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.stepstone.de",
+      "https://de.indeed.com",
+      "https://www.make-it-in-germany.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_037",
+    "pays": "Allemagne",
+    "domaine_etude": "Pharmacie",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 48300.0,
+      "montant_dzd": 7245000.0
+    },
+    "taux_emploi_apres_diplome_pct": 91.0,
+    "delai_moyen_trouver_emploi_mois": 3.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "140 jours pleins/280 demi-jours"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 18,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Siemens",
+      "SAP",
+      "BMW"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.stepstone.de",
+      "https://de.indeed.com",
+      "https://www.make-it-in-germany.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_038",
+    "pays": "Allemagne",
+    "domaine_etude": "Electronique",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 49680.0,
+      "montant_dzd": 7452000.0
+    },
+    "taux_emploi_apres_diplome_pct": 91.0,
+    "delai_moyen_trouver_emploi_mois": 3.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "140 jours pleins/280 demi-jours"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 18,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Bosch",
+      "Bayer",
+      "Deutsche Bank"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.stepstone.de",
+      "https://de.indeed.com",
+      "https://www.make-it-in-germany.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_039",
+    "pays": "Allemagne",
+    "domaine_etude": "Mecanique",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 46000.0,
+      "montant_dzd": 6900000.0
+    },
+    "taux_emploi_apres_diplome_pct": 91.0,
+    "delai_moyen_trouver_emploi_mois": 3.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "140 jours pleins/280 demi-jours"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 18,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "SAP",
+      "BMW",
+      "Siemens"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.stepstone.de",
+      "https://de.indeed.com",
+      "https://www.make-it-in-germany.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_040",
+    "pays": "Allemagne",
+    "domaine_etude": "Biologie",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 42780.0,
+      "montant_dzd": 6417000.0
+    },
+    "taux_emploi_apres_diplome_pct": 91.0,
+    "delai_moyen_trouver_emploi_mois": 3.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "140 jours pleins/280 demi-jours"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 18,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Bayer",
+      "Deutsche Bank",
+      "Bosch"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.stepstone.de",
+      "https://de.indeed.com",
+      "https://www.make-it-in-germany.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_041",
+    "pays": "Italie",
+    "domaine_etude": "Informatique/IA",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 36000.0,
+      "montant_dzd": 5400000.0
+    },
+    "taux_emploi_apres_diplome_pct": 69.6,
+    "delai_moyen_trouver_emploi_mois": 6.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "20h/semaine (1040h/an)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Pirelli",
+      "Enel",
+      "Intesa Sanpaolo"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.infojobs.it",
+      "https://it.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_042",
+    "pays": "Italie",
+    "domaine_etude": "Medecine",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 34500.0,
+      "montant_dzd": 5175000.0
+    },
+    "taux_emploi_apres_diplome_pct": 69.6,
+    "delai_moyen_trouver_emploi_mois": 6.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "20h/semaine (1040h/an)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Chiesi",
+      "Leonardo",
+      "Ferrari"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.infojobs.it",
+      "https://it.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_043",
+    "pays": "Italie",
+    "domaine_etude": "Genie civil",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 30000.0,
+      "montant_dzd": 4500000.0
+    },
+    "taux_emploi_apres_diplome_pct": 69.6,
+    "delai_moyen_trouver_emploi_mois": 6.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "20h/semaine (1040h/an)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Enel",
+      "Intesa Sanpaolo",
+      "Pirelli"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.infojobs.it",
+      "https://it.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_044",
+    "pays": "Italie",
+    "domaine_etude": "Droit",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 28500.0,
+      "montant_dzd": 4275000.0
+    },
+    "taux_emploi_apres_diplome_pct": 69.6,
+    "delai_moyen_trouver_emploi_mois": 6.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "20h/semaine (1040h/an)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Leonardo",
+      "Ferrari",
+      "Chiesi"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.infojobs.it",
+      "https://it.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_045",
+    "pays": "Italie",
+    "domaine_etude": "Economie/Finance",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 33000.0,
+      "montant_dzd": 4950000.0
+    },
+    "taux_emploi_apres_diplome_pct": 69.6,
+    "delai_moyen_trouver_emploi_mois": 6.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "20h/semaine (1040h/an)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Intesa Sanpaolo",
+      "Pirelli",
+      "Enel"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.infojobs.it",
+      "https://it.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_046",
+    "pays": "Italie",
+    "domaine_etude": "Architecture",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 27600.0,
+      "montant_dzd": 4140000.0
+    },
+    "taux_emploi_apres_diplome_pct": 69.6,
+    "delai_moyen_trouver_emploi_mois": 6.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "20h/semaine (1040h/an)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Ferrari",
+      "Chiesi",
+      "Leonardo"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.infojobs.it",
+      "https://it.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_047",
+    "pays": "Italie",
+    "domaine_etude": "Pharmacie",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 31500.0,
+      "montant_dzd": 4725000.0
+    },
+    "taux_emploi_apres_diplome_pct": 69.6,
+    "delai_moyen_trouver_emploi_mois": 6.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "20h/semaine (1040h/an)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Pirelli",
+      "Enel",
+      "Intesa Sanpaolo"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.infojobs.it",
+      "https://it.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_048",
+    "pays": "Italie",
+    "domaine_etude": "Electronique",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 32400.0,
+      "montant_dzd": 4860000.0
+    },
+    "taux_emploi_apres_diplome_pct": 69.6,
+    "delai_moyen_trouver_emploi_mois": 6.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "20h/semaine (1040h/an)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Chiesi",
+      "Leonardo",
+      "Ferrari"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.infojobs.it",
+      "https://it.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_049",
+    "pays": "Italie",
+    "domaine_etude": "Mecanique",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 30000.0,
+      "montant_dzd": 4500000.0
+    },
+    "taux_emploi_apres_diplome_pct": 69.6,
+    "delai_moyen_trouver_emploi_mois": 6.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "20h/semaine (1040h/an)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Enel",
+      "Intesa Sanpaolo",
+      "Pirelli"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.infojobs.it",
+      "https://it.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_050",
+    "pays": "Italie",
+    "domaine_etude": "Biologie",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 27900.0,
+      "montant_dzd": 4185000.0
+    },
+    "taux_emploi_apres_diplome_pct": 69.6,
+    "delai_moyen_trouver_emploi_mois": 6.5,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "20h/semaine (1040h/an)"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Leonardo",
+      "Ferrari",
+      "Chiesi"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.infojobs.it",
+      "https://it.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_051",
+    "pays": "Espagne",
+    "domaine_etude": "Informatique/IA",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 37200.0,
+      "montant_dzd": 5580000.0
+    },
+    "taux_emploi_apres_diplome_pct": 76.0,
+    "delai_moyen_trouver_emploi_mois": 5.8,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "30h/semaine"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Santander",
+      "Ferrovial",
+      "Indra"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.infojobs.net",
+      "https://es.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_052",
+    "pays": "Espagne",
+    "domaine_etude": "Medecine",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 35650.0,
+      "montant_dzd": 5347500.0
+    },
+    "taux_emploi_apres_diplome_pct": 76.0,
+    "delai_moyen_trouver_emploi_mois": 5.8,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "30h/semaine"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Iberdrola",
+      "Grifols",
+      "Telefonica"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.infojobs.net",
+      "https://es.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_053",
+    "pays": "Espagne",
+    "domaine_etude": "Genie civil",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 31000.0,
+      "montant_dzd": 4650000.0
+    },
+    "taux_emploi_apres_diplome_pct": 76.0,
+    "delai_moyen_trouver_emploi_mois": 5.8,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "30h/semaine"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Ferrovial",
+      "Indra",
+      "Santander"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.infojobs.net",
+      "https://es.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_054",
+    "pays": "Espagne",
+    "domaine_etude": "Droit",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 29450.0,
+      "montant_dzd": 4417500.0
+    },
+    "taux_emploi_apres_diplome_pct": 76.0,
+    "delai_moyen_trouver_emploi_mois": 5.8,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "30h/semaine"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Grifols",
+      "Telefonica",
+      "Iberdrola"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.infojobs.net",
+      "https://es.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_055",
+    "pays": "Espagne",
+    "domaine_etude": "Economie/Finance",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 34100.0,
+      "montant_dzd": 5115000.0
+    },
+    "taux_emploi_apres_diplome_pct": 76.0,
+    "delai_moyen_trouver_emploi_mois": 5.8,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "30h/semaine"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Indra",
+      "Santander",
+      "Ferrovial"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.infojobs.net",
+      "https://es.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_056",
+    "pays": "Espagne",
+    "domaine_etude": "Architecture",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 28520.0,
+      "montant_dzd": 4278000.0
+    },
+    "taux_emploi_apres_diplome_pct": 76.0,
+    "delai_moyen_trouver_emploi_mois": 5.8,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "30h/semaine"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Telefonica",
+      "Iberdrola",
+      "Grifols"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.infojobs.net",
+      "https://es.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_057",
+    "pays": "Espagne",
+    "domaine_etude": "Pharmacie",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 32550.0,
+      "montant_dzd": 4882500.0
+    },
+    "taux_emploi_apres_diplome_pct": 76.0,
+    "delai_moyen_trouver_emploi_mois": 5.8,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "30h/semaine"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Santander",
+      "Ferrovial",
+      "Indra"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.infojobs.net",
+      "https://es.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_058",
+    "pays": "Espagne",
+    "domaine_etude": "Electronique",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 33480.0,
+      "montant_dzd": 5022000.0
+    },
+    "taux_emploi_apres_diplome_pct": 76.0,
+    "delai_moyen_trouver_emploi_mois": 5.8,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "30h/semaine"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Iberdrola",
+      "Grifols",
+      "Telefonica"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.infojobs.net",
+      "https://es.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_059",
+    "pays": "Espagne",
+    "domaine_etude": "Mecanique",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 31000.0,
+      "montant_dzd": 4650000.0
+    },
+    "taux_emploi_apres_diplome_pct": 76.0,
+    "delai_moyen_trouver_emploi_mois": 5.8,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "30h/semaine"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Ferrovial",
+      "Indra",
+      "Santander"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.infojobs.net",
+      "https://es.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_060",
+    "pays": "Espagne",
+    "domaine_etude": "Biologie",
+    "salaire_annuel_debutant": {
+      "devise": "EUR",
+      "montant_local": 28830.0,
+      "montant_dzd": 4324500.0
+    },
+    "taux_emploi_apres_diplome_pct": 76.0,
+    "delai_moyen_trouver_emploi_mois": 5.8,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "30h/semaine"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": true,
+      "delai_estime_annees": 5
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Grifols",
+      "Telefonica",
+      "Iberdrola"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.infojobs.net",
+      "https://es.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_061",
+    "pays": "Malaisie",
+    "domaine_etude": "Informatique/IA",
+    "salaire_annuel_debutant": {
+      "devise": "MYR",
+      "montant_local": 50400.0,
+      "montant_dzd": 1587600.0
+    },
+    "taux_emploi_apres_diplome_pct": 78.0,
+    "delai_moyen_trouver_emploi_mois": 5.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "20h/semaine pendant vacances >7 jours"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 6,
+    "residence_permanente": {
+      "possible": false,
+      "delai_estime_annees": null
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Petronas",
+      "Axiata",
+      "Intel Malaysia"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.jobstreet.com.my",
+      "https://my.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_062",
+    "pays": "Malaisie",
+    "domaine_etude": "Medecine",
+    "salaire_annuel_debutant": {
+      "devise": "MYR",
+      "montant_local": 48300.0,
+      "montant_dzd": 1521450.0
+    },
+    "taux_emploi_apres_diplome_pct": 78.0,
+    "delai_moyen_trouver_emploi_mois": 5.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "20h/semaine pendant vacances >7 jours"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 6,
+    "residence_permanente": {
+      "possible": false,
+      "delai_estime_annees": null
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Maybank",
+      "Top Glove",
+      "AirAsia"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.jobstreet.com.my",
+      "https://my.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_063",
+    "pays": "Malaisie",
+    "domaine_etude": "Genie civil",
+    "salaire_annuel_debutant": {
+      "devise": "MYR",
+      "montant_local": 42000.0,
+      "montant_dzd": 1323000.0
+    },
+    "taux_emploi_apres_diplome_pct": 78.0,
+    "delai_moyen_trouver_emploi_mois": 5.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "20h/semaine pendant vacances >7 jours"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 6,
+    "residence_permanente": {
+      "possible": false,
+      "delai_estime_annees": null
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Axiata",
+      "Intel Malaysia",
+      "Petronas"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.jobstreet.com.my",
+      "https://my.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_064",
+    "pays": "Malaisie",
+    "domaine_etude": "Droit",
+    "salaire_annuel_debutant": {
+      "devise": "MYR",
+      "montant_local": 39900.0,
+      "montant_dzd": 1256850.0
+    },
+    "taux_emploi_apres_diplome_pct": 78.0,
+    "delai_moyen_trouver_emploi_mois": 5.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "20h/semaine pendant vacances >7 jours"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 6,
+    "residence_permanente": {
+      "possible": false,
+      "delai_estime_annees": null
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Top Glove",
+      "AirAsia",
+      "Maybank"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.jobstreet.com.my",
+      "https://my.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_065",
+    "pays": "Malaisie",
+    "domaine_etude": "Economie/Finance",
+    "salaire_annuel_debutant": {
+      "devise": "MYR",
+      "montant_local": 46200.0,
+      "montant_dzd": 1455300.0
+    },
+    "taux_emploi_apres_diplome_pct": 78.0,
+    "delai_moyen_trouver_emploi_mois": 5.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "20h/semaine pendant vacances >7 jours"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 6,
+    "residence_permanente": {
+      "possible": false,
+      "delai_estime_annees": null
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Intel Malaysia",
+      "Petronas",
+      "Axiata"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.jobstreet.com.my",
+      "https://my.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_066",
+    "pays": "Malaisie",
+    "domaine_etude": "Architecture",
+    "salaire_annuel_debutant": {
+      "devise": "MYR",
+      "montant_local": 38640.0,
+      "montant_dzd": 1217160.0
+    },
+    "taux_emploi_apres_diplome_pct": 78.0,
+    "delai_moyen_trouver_emploi_mois": 5.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "20h/semaine pendant vacances >7 jours"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 6,
+    "residence_permanente": {
+      "possible": false,
+      "delai_estime_annees": null
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "AirAsia",
+      "Maybank",
+      "Top Glove"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.jobstreet.com.my",
+      "https://my.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_067",
+    "pays": "Malaisie",
+    "domaine_etude": "Pharmacie",
+    "salaire_annuel_debutant": {
+      "devise": "MYR",
+      "montant_local": 44100.0,
+      "montant_dzd": 1389150.0
+    },
+    "taux_emploi_apres_diplome_pct": 78.0,
+    "delai_moyen_trouver_emploi_mois": 5.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "20h/semaine pendant vacances >7 jours"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 6,
+    "residence_permanente": {
+      "possible": false,
+      "delai_estime_annees": null
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Petronas",
+      "Axiata",
+      "Intel Malaysia"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.jobstreet.com.my",
+      "https://my.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_068",
+    "pays": "Malaisie",
+    "domaine_etude": "Electronique",
+    "salaire_annuel_debutant": {
+      "devise": "MYR",
+      "montant_local": 45360.0,
+      "montant_dzd": 1428840.0
+    },
+    "taux_emploi_apres_diplome_pct": 78.0,
+    "delai_moyen_trouver_emploi_mois": 5.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "20h/semaine pendant vacances >7 jours"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 6,
+    "residence_permanente": {
+      "possible": false,
+      "delai_estime_annees": null
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Maybank",
+      "Top Glove",
+      "AirAsia"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.jobstreet.com.my",
+      "https://my.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_069",
+    "pays": "Malaisie",
+    "domaine_etude": "Mecanique",
+    "salaire_annuel_debutant": {
+      "devise": "MYR",
+      "montant_local": 42000.0,
+      "montant_dzd": 1323000.0
+    },
+    "taux_emploi_apres_diplome_pct": 78.0,
+    "delai_moyen_trouver_emploi_mois": 5.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "20h/semaine pendant vacances >7 jours"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 6,
+    "residence_permanente": {
+      "possible": false,
+      "delai_estime_annees": null
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Axiata",
+      "Intel Malaysia",
+      "Petronas"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.jobstreet.com.my",
+      "https://my.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_070",
+    "pays": "Malaisie",
+    "domaine_etude": "Biologie",
+    "salaire_annuel_debutant": {
+      "devise": "MYR",
+      "montant_local": 39060.0,
+      "montant_dzd": 1230390.0
+    },
+    "taux_emploi_apres_diplome_pct": 78.0,
+    "delai_moyen_trouver_emploi_mois": 5.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "20h/semaine pendant vacances >7 jours"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 6,
+    "residence_permanente": {
+      "possible": false,
+      "delai_estime_annees": null
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Top Glove",
+      "AirAsia",
+      "Maybank"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.jobstreet.com.my",
+      "https://my.indeed.com",
+      "https://www.linkedin.com/jobs"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_071",
+    "pays": "Chine",
+    "domaine_etude": "Informatique/IA",
+    "salaire_annuel_debutant": {
+      "devise": "CNY",
+      "montant_local": 216000.0,
+      "montant_dzd": 4104000.0
+    },
+    "taux_emploi_apres_diplome_pct": 80.0,
+    "delai_moyen_trouver_emploi_mois": 5.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "8h/semaine en semestre; 16h vacances"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": false,
+      "delai_estime_annees": null
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Sinopec",
+      "Huawei",
+      "Tencent"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.zhaopin.com",
+      "https://www.51job.com",
+      "https://www.liepin.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_072",
+    "pays": "Chine",
+    "domaine_etude": "Medecine",
+    "salaire_annuel_debutant": {
+      "devise": "CNY",
+      "montant_local": 207000.0,
+      "montant_dzd": 3933000.0
+    },
+    "taux_emploi_apres_diplome_pct": 80.0,
+    "delai_moyen_trouver_emploi_mois": 5.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "8h/semaine en semestre; 16h vacances"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": false,
+      "delai_estime_annees": null
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Ping An",
+      "Alibaba",
+      "BYD"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.zhaopin.com",
+      "https://www.51job.com",
+      "https://www.liepin.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_073",
+    "pays": "Chine",
+    "domaine_etude": "Genie civil",
+    "salaire_annuel_debutant": {
+      "devise": "CNY",
+      "montant_local": 180000.0,
+      "montant_dzd": 3420000.0
+    },
+    "taux_emploi_apres_diplome_pct": 80.0,
+    "delai_moyen_trouver_emploi_mois": 5.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "8h/semaine en semestre; 16h vacances"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": false,
+      "delai_estime_annees": null
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Huawei",
+      "Tencent",
+      "Sinopec"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.zhaopin.com",
+      "https://www.51job.com",
+      "https://www.liepin.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_074",
+    "pays": "Chine",
+    "domaine_etude": "Droit",
+    "salaire_annuel_debutant": {
+      "devise": "CNY",
+      "montant_local": 171000.0,
+      "montant_dzd": 3249000.0
+    },
+    "taux_emploi_apres_diplome_pct": 80.0,
+    "delai_moyen_trouver_emploi_mois": 5.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "8h/semaine en semestre; 16h vacances"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": false,
+      "delai_estime_annees": null
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Alibaba",
+      "BYD",
+      "Ping An"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.zhaopin.com",
+      "https://www.51job.com",
+      "https://www.liepin.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_075",
+    "pays": "Chine",
+    "domaine_etude": "Economie/Finance",
+    "salaire_annuel_debutant": {
+      "devise": "CNY",
+      "montant_local": 198000.0,
+      "montant_dzd": 3762000.0
+    },
+    "taux_emploi_apres_diplome_pct": 80.0,
+    "delai_moyen_trouver_emploi_mois": 5.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "8h/semaine en semestre; 16h vacances"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": false,
+      "delai_estime_annees": null
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Tencent",
+      "Sinopec",
+      "Huawei"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.zhaopin.com",
+      "https://www.51job.com",
+      "https://www.liepin.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_076",
+    "pays": "Chine",
+    "domaine_etude": "Architecture",
+    "salaire_annuel_debutant": {
+      "devise": "CNY",
+      "montant_local": 165600.0,
+      "montant_dzd": 3146400.0
+    },
+    "taux_emploi_apres_diplome_pct": 80.0,
+    "delai_moyen_trouver_emploi_mois": 5.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "8h/semaine en semestre; 16h vacances"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": false,
+      "delai_estime_annees": null
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "BYD",
+      "Ping An",
+      "Alibaba"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.zhaopin.com",
+      "https://www.51job.com",
+      "https://www.liepin.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_077",
+    "pays": "Chine",
+    "domaine_etude": "Pharmacie",
+    "salaire_annuel_debutant": {
+      "devise": "CNY",
+      "montant_local": 189000.0,
+      "montant_dzd": 3591000.0
+    },
+    "taux_emploi_apres_diplome_pct": 80.0,
+    "delai_moyen_trouver_emploi_mois": 5.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "8h/semaine en semestre; 16h vacances"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": false,
+      "delai_estime_annees": null
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Sinopec",
+      "Huawei",
+      "Tencent"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.zhaopin.com",
+      "https://www.51job.com",
+      "https://www.liepin.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_078",
+    "pays": "Chine",
+    "domaine_etude": "Electronique",
+    "salaire_annuel_debutant": {
+      "devise": "CNY",
+      "montant_local": 194400.0,
+      "montant_dzd": 3693600.0
+    },
+    "taux_emploi_apres_diplome_pct": 80.0,
+    "delai_moyen_trouver_emploi_mois": 5.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "8h/semaine en semestre; 16h vacances"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": false,
+      "delai_estime_annees": null
+    },
+    "marche_porteur": {
+      "oui_non": true,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Ping An",
+      "Alibaba",
+      "BYD"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.zhaopin.com",
+      "https://www.51job.com",
+      "https://www.liepin.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_079",
+    "pays": "Chine",
+    "domaine_etude": "Mecanique",
+    "salaire_annuel_debutant": {
+      "devise": "CNY",
+      "montant_local": 180000.0,
+      "montant_dzd": 3420000.0
+    },
+    "taux_emploi_apres_diplome_pct": 80.0,
+    "delai_moyen_trouver_emploi_mois": 5.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "8h/semaine en semestre; 16h vacances"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": false,
+      "delai_estime_annees": null
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Huawei",
+      "Tencent",
+      "Sinopec"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.zhaopin.com",
+      "https://www.51job.com",
+      "https://www.liepin.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  },
+  {
+    "id": "job_080",
+    "pays": "Chine",
+    "domaine_etude": "Biologie",
+    "salaire_annuel_debutant": {
+      "devise": "CNY",
+      "montant_local": 167400.0,
+      "montant_dzd": 3180600.0
+    },
+    "taux_emploi_apres_diplome_pct": 80.0,
+    "delai_moyen_trouver_emploi_mois": 5.0,
+    "travail_pendant_etudes": {
+      "possible": true,
+      "limite": "8h/semaine en semestre; 16h vacances"
+    },
+    "visa_recherche_emploi_apres_diplome_mois": 12,
+    "residence_permanente": {
+      "possible": false,
+      "delai_estime_annees": null
+    },
+    "marche_porteur": {
+      "oui_non": false,
+      "explication_courte": "Demande stable dans secteurs techniques/sante; variation selon region et langue."
+    },
+    "entreprises_recruteuses": [
+      "Alibaba",
+      "BYD",
+      "Ping An"
+    ],
+    "sites_emploi_locaux": [
+      "https://www.zhaopin.com",
+      "https://www.51job.com",
+      "https://www.liepin.com"
+    ],
+    "sources": [
+      "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-2025_5345f034/full-report.html",
+      "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Employment_rates_of_recent_graduates",
+      "https://www.glassdoor.com"
+    ],
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "salaire_annuel_debutant",
+        "taux_emploi_apres_diplome_pct",
+        "delai_moyen_trouver_emploi_mois"
+      ],
+      "note": "Valeurs salary/emploi agregees par pays + estimation par domaine (snapshot)."
+    }
+  }
+]

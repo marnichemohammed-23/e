@@ -1,0 +1,277 @@
+[
+  {
+    "id": "living_001",
+    "pays": "France",
+    "ville": "Paris",
+    "loyer_mensuel": {
+      "studio_eur": 1379,
+      "studio_dzd": 206850,
+      "colocation_eur": 850,
+      "colocation_dzd": 127500,
+      "cite_universitaire_eur": null,
+      "cite_universitaire_dzd": null
+    },
+    "prix_moyen_repas_eur": 15,
+    "prix_moyen_courses_mensuelles_eur": 300,
+    "prix_transport_mensuel_eur": 86,
+    "prix_assurance_maladie_annuelle_eur": null,
+    "prix_forfait_mobile_mensuel_eur": 20,
+    "budget_mensuel_total_eur": {
+      "minimum": 1400,
+      "confortable": 2200
+    },
+    "sites_recherche_logement": [
+      "https://www.campusfrance.org/fr/se-loger",
+      "https://www.lokaviz.fr/",
+      "https://www.leboncoin.fr/"
+    ],
+    "source_name": "Numbeo + Campus France logement",
+    "source_url": "https://www.numbeo.com/cost-of-living/in/Paris",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["colocation", "cite_universitaire", "assurance_maladie"],
+      "note": "Numbeo est communautaire, pas une base gouvernementale officielle."
+    }
+  },
+  {
+    "id": "living_002",
+    "pays": "Canada",
+    "ville": "Toronto",
+    "loyer_mensuel": {
+      "studio_eur": 1560,
+      "studio_dzd": 234000,
+      "colocation_eur": 950,
+      "colocation_dzd": 142500,
+      "cite_universitaire_eur": null,
+      "cite_universitaire_dzd": null
+    },
+    "prix_moyen_repas_eur": 18,
+    "prix_moyen_courses_mensuelles_eur": 320,
+    "prix_transport_mensuel_eur": 105,
+    "prix_assurance_maladie_annuelle_eur": null,
+    "prix_forfait_mobile_mensuel_eur": 35,
+    "budget_mensuel_total_eur": {
+      "minimum": 1700,
+      "confortable": 2600
+    },
+    "sites_recherche_logement": [
+      "https://www.numbeo.com/cost-of-living/in/Toronto",
+      "https://www.realtor.ca/",
+      "https://www.kijiji.ca/"
+    ],
+    "source_name": "Numbeo",
+    "source_url": "https://www.numbeo.com/cost-of-living/in/Toronto",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["conversion EUR", "colocation", "cite_universitaire", "assurance_maladie"],
+      "note": "Valeurs de base tirees de Numbeo et converties."
+    }
+  },
+  {
+    "id": "living_003",
+    "pays": "Turquie",
+    "ville": "Istanbul",
+    "loyer_mensuel": {
+      "studio_eur": 1150,
+      "studio_dzd": 172500,
+      "colocation_eur": 550,
+      "colocation_dzd": 82500,
+      "cite_universitaire_eur": null,
+      "cite_universitaire_dzd": null
+    },
+    "prix_moyen_repas_eur": 8,
+    "prix_moyen_courses_mensuelles_eur": 180,
+    "prix_transport_mensuel_eur": 30,
+    "prix_assurance_maladie_annuelle_eur": null,
+    "prix_forfait_mobile_mensuel_eur": 12,
+    "budget_mensuel_total_eur": {
+      "minimum": 800,
+      "confortable": 1300
+    },
+    "sites_recherche_logement": [
+      "https://www.numbeo.com/cost-of-living/in/Istanbul",
+      "https://www.sahibinden.com/"
+    ],
+    "source_name": "Numbeo",
+    "source_url": "https://www.numbeo.com/cost-of-living/in/Istanbul",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["EUR conversion", "cite_universitaire", "assurance_maladie"],
+      "note": "Numbeo fournit des valeurs en TRY; conversion EUR approx."
+    }
+  },
+  {
+    "id": "living_004",
+    "pays": "Allemagne",
+    "ville": "Berlin",
+    "loyer_mensuel": {
+      "studio_eur": 1291,
+      "studio_dzd": 193650,
+      "colocation_eur": 700,
+      "colocation_dzd": 105000,
+      "cite_universitaire_eur": null,
+      "cite_universitaire_dzd": null
+    },
+    "prix_moyen_repas_eur": 14,
+    "prix_moyen_courses_mensuelles_eur": 260,
+    "prix_transport_mensuel_eur": 49,
+    "prix_assurance_maladie_annuelle_eur": 1440,
+    "prix_forfait_mobile_mensuel_eur": 20,
+    "budget_mensuel_total_eur": {
+      "minimum": 1200,
+      "confortable": 1900
+    },
+    "sites_recherche_logement": [
+      "https://www.numbeo.com/cost-of-living/in/Berlin",
+      "https://www.wg-gesucht.de/",
+      "https://www.immobilienscout24.de/"
+    ],
+    "source_name": "Numbeo",
+    "source_url": "https://www.numbeo.com/cost-of-living/in/Berlin",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["cite_universitaire", "assurance_maladie_annuelle_eur"],
+      "note": "Assurance sante etudiante varie selon caisse et age."
+    }
+  },
+  {
+    "id": "living_005",
+    "pays": "Italie",
+    "ville": "Rome",
+    "loyer_mensuel": {
+      "studio_eur": 1161,
+      "studio_dzd": 174150,
+      "colocation_eur": 650,
+      "colocation_dzd": 97500,
+      "cite_universitaire_eur": null,
+      "cite_universitaire_dzd": null
+    },
+    "prix_moyen_repas_eur": 15,
+    "prix_moyen_courses_mensuelles_eur": 250,
+    "prix_transport_mensuel_eur": 35,
+    "prix_assurance_maladie_annuelle_eur": null,
+    "prix_forfait_mobile_mensuel_eur": 12,
+    "budget_mensuel_total_eur": {
+      "minimum": 1050,
+      "confortable": 1700
+    },
+    "sites_recherche_logement": [
+      "https://www.numbeo.com/cost-of-living/in/Rome",
+      "https://www.idealista.it/"
+    ],
+    "source_name": "Numbeo",
+    "source_url": "https://www.numbeo.com/cost-of-living/in/Rome",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["colocation", "cite_universitaire", "assurance_maladie_annuelle_eur"],
+      "note": "Valeurs basees sur donnees communautaires."
+    }
+  },
+  {
+    "id": "living_006",
+    "pays": "Espagne",
+    "ville": "Madrid",
+    "loyer_mensuel": {
+      "studio_eur": 1285,
+      "studio_dzd": 192750,
+      "colocation_eur": 700,
+      "colocation_dzd": 105000,
+      "cite_universitaire_eur": null,
+      "cite_universitaire_dzd": null
+    },
+    "prix_moyen_repas_eur": 14,
+    "prix_moyen_courses_mensuelles_eur": 240,
+    "prix_transport_mensuel_eur": 30,
+    "prix_assurance_maladie_annuelle_eur": null,
+    "prix_forfait_mobile_mensuel_eur": 15,
+    "budget_mensuel_total_eur": {
+      "minimum": 1100,
+      "confortable": 1750
+    },
+    "sites_recherche_logement": [
+      "https://www.numbeo.com/cost-of-living/in/Madrid",
+      "https://www.idealista.com/"
+    ],
+    "source_name": "Numbeo",
+    "source_url": "https://www.numbeo.com/cost-of-living/in/Madrid",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["cite_universitaire", "assurance_maladie_annuelle_eur"],
+      "note": "Prix variables selon quartier et statut etudiant."
+    }
+  },
+  {
+    "id": "living_007",
+    "pays": "Malaisie",
+    "ville": "Kuala Lumpur",
+    "loyer_mensuel": {
+      "studio_eur": 522,
+      "studio_dzd": 78300,
+      "colocation_eur": 280,
+      "colocation_dzd": 42000,
+      "cite_universitaire_eur": null,
+      "cite_universitaire_dzd": null
+    },
+    "prix_moyen_repas_eur": 4,
+    "prix_moyen_courses_mensuelles_eur": 130,
+    "prix_transport_mensuel_eur": 20,
+    "prix_assurance_maladie_annuelle_eur": null,
+    "prix_forfait_mobile_mensuel_eur": 8,
+    "budget_mensuel_total_eur": {
+      "minimum": 500,
+      "confortable": 900
+    },
+    "sites_recherche_logement": [
+      "https://www.numbeo.com/cost-of-living/in/Kuala-Lumpur",
+      "https://www.iproperty.com.my/"
+    ],
+    "source_name": "Numbeo",
+    "source_url": "https://www.numbeo.com/cost-of-living/in/Kuala-Lumpur",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["EUR conversion", "cite_universitaire", "assurance_maladie_annuelle_eur"],
+      "note": "Numbeo en MYR converti en EUR/DZD."
+    }
+  },
+  {
+    "id": "living_008",
+    "pays": "Chine",
+    "ville": "Beijing",
+    "loyer_mensuel": {
+      "studio_eur": 960,
+      "studio_dzd": 144000,
+      "colocation_eur": 500,
+      "colocation_dzd": 75000,
+      "cite_universitaire_eur": null,
+      "cite_universitaire_dzd": null
+    },
+    "prix_moyen_repas_eur": 5,
+    "prix_moyen_courses_mensuelles_eur": 170,
+    "prix_transport_mensuel_eur": 25,
+    "prix_assurance_maladie_annuelle_eur": null,
+    "prix_forfait_mobile_mensuel_eur": 10,
+    "budget_mensuel_total_eur": {
+      "minimum": 750,
+      "confortable": 1300
+    },
+    "sites_recherche_logement": [
+      "https://www.numbeo.com/cost-of-living/in/Beijing",
+      "https://www.anjuke.com/"
+    ],
+    "source_name": "Numbeo",
+    "source_url": "https://www.numbeo.com/cost-of-living/in/Beijing",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["EUR conversion", "cite_universitaire", "assurance_maladie_annuelle_eur"],
+      "note": "Valeurs de reference, pas un tarif officiel gouvernemental."
+    }
+  }
+]

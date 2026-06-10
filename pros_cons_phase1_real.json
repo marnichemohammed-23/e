@@ -1,0 +1,258 @@
+[
+  {
+    "id": "pc_001",
+    "pays": "France",
+    "pros": {
+      "qualite_education_classement_mondial": "Plusieurs universites dans les classements QS/THE (ex: PSL, Sorbonne)",
+      "cout_vie_vs_alger": "Plus eleve",
+      "opportunites_travail": "Bonnes dans tech, ingenierie, sante",
+      "facilite_visa_note_1_10": 6,
+      "accueil_etudiants_internationaux": "Bon ecosysteme Campus France",
+      "systeme_sante": "Solide",
+      "vie_culturelle": "Tres riche",
+      "residence_permanente": "Possible sous conditions de sejour et emploi"
+    },
+    "cons": {
+      "barriere_linguistique": "Francais souvent requis (niveau B2/C1 selon filiere)",
+      "climat_vs_algerie": "Plus froid et humide selon region",
+      "racisme_xenophobie_niveau_percu": "Variable",
+      "reconnaissance_diplome_en_algerie": "Generalement bonne, selon domaine",
+      "cout_vie_eleve": true,
+      "eloignement_geographique": "Moyen",
+      "difficultes_administratives": "Oui (visa, OFII, logement)"
+    },
+    "note_globale_etudiant_algerien_sur_10": 8.0,
+    "source_name": "Campus France, QS Rankings, OECD",
+    "source_url": "https://www.campusfrance.org/fr",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["facilite_visa_note_1_10", "racisme_xenophobie_niveau_percu", "note_globale_etudiant_algerien_sur_10"],
+      "note": "Une partie est analytique/subjective."
+    }
+  },
+  {
+    "id": "pc_002",
+    "pays": "Canada",
+    "pros": {
+      "qualite_education_classement_mondial": "Universites bien classees (Toronto, UBC, McGill)",
+      "cout_vie_vs_alger": "Beaucoup plus eleve",
+      "opportunites_travail": "Bonnes, surtout STEM et sante",
+      "facilite_visa_note_1_10": 5,
+      "accueil_etudiants_internationaux": "Tres fort",
+      "systeme_sante": "Bon mais acces dependant de la province",
+      "vie_culturelle": "Multiculturelle",
+      "residence_permanente": "Voies d immigration apres etudes existent"
+    },
+    "cons": {
+      "barriere_linguistique": "Anglais/francais requis",
+      "climat_vs_algerie": "Hiver tres froid",
+      "racisme_xenophobie_niveau_percu": "Variable",
+      "reconnaissance_diplome_en_algerie": "Bonne",
+      "cout_vie_eleve": true,
+      "eloignement_geographique": "Eleve",
+      "difficultes_administratives": "Dossiers lourds et preuves de fonds exigees"
+    },
+    "note_globale_etudiant_algerien_sur_10": 8.2,
+    "source_name": "IRCC, EduCanada, QS Rankings, OECD",
+    "source_url": "https://www.educanada.ca",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["facilite_visa_note_1_10", "racisme_xenophobie_niveau_percu", "note_globale_etudiant_algerien_sur_10"],
+      "note": "Synthese qualitative, pas indicateur officiel unique."
+    }
+  },
+  {
+    "id": "pc_003",
+    "pays": "Turquie",
+    "pros": {
+      "qualite_education_classement_mondial": "Universites de reference (METU, Bogazici, ITU)",
+      "cout_vie_vs_alger": "Souvent plus abordable que Europe de l Ouest",
+      "opportunites_travail": "Moyennes, dependent du turc et du secteur",
+      "facilite_visa_note_1_10": 7,
+      "accueil_etudiants_internationaux": "Bon via Turkiye Scholarships",
+      "systeme_sante": "Correct",
+      "vie_culturelle": "Tres riche",
+      "residence_permanente": "Possible mais moins directe que Canada"
+    },
+    "cons": {
+      "barriere_linguistique": "Turc souvent necessaire hors programmes anglophones",
+      "climat_vs_algerie": "Variable selon region",
+      "racisme_xenophobie_niveau_percu": "Variable",
+      "reconnaissance_diplome_en_algerie": "Variable selon universite",
+      "cout_vie_eleve": false,
+      "eloignement_geographique": "Faible a moyen",
+      "difficultes_administratives": "Permis residence et equivalences"
+    },
+    "note_globale_etudiant_algerien_sur_10": 7.6,
+    "source_name": "Turkiye Scholarships, QS Rankings",
+    "source_url": "https://www.turkiyeburslari.gov.tr/",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["facilite_visa_note_1_10", "racisme_xenophobie_niveau_percu", "note_globale_etudiant_algerien_sur_10"],
+      "note": "Scores interpretes."
+    }
+  },
+  {
+    "id": "pc_004",
+    "pays": "Allemagne",
+    "pros": {
+      "qualite_education_classement_mondial": "Tres forte en ingenierie et sciences",
+      "cout_vie_vs_alger": "Plus eleve",
+      "opportunites_travail": "Fortes pour profils techniques",
+      "facilite_visa_note_1_10": 6,
+      "accueil_etudiants_internationaux": "Bon ecosysteme DAAD",
+      "systeme_sante": "Tres bon",
+      "vie_culturelle": "Riche et diverse",
+      "residence_permanente": "Possible apres emploi et duree de sejour"
+    },
+    "cons": {
+      "barriere_linguistique": "Allemand souvent necessaire sur le marche emploi",
+      "climat_vs_algerie": "Plus froid",
+      "racisme_xenophobie_niveau_percu": "Variable",
+      "reconnaissance_diplome_en_algerie": "Bonne pour universites reconnues",
+      "cout_vie_eleve": true,
+      "eloignement_geographique": "Moyen",
+      "difficultes_administratives": "Compte bloque, rendez-vous visa"
+    },
+    "note_globale_etudiant_algerien_sur_10": 8.1,
+    "source_name": "DAAD, OECD, QS",
+    "source_url": "https://www.daad.de/en/",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["facilite_visa_note_1_10", "racisme_xenophobie_niveau_percu", "note_globale_etudiant_algerien_sur_10"],
+      "note": "Evaluation composite non officielle."
+    }
+  },
+  {
+    "id": "pc_005",
+    "pays": "Italie",
+    "pros": {
+      "qualite_education_classement_mondial": "Bonnes universites historiques (Bologna, Sapienza, Polimi)",
+      "cout_vie_vs_alger": "Plus eleve mais souvent moins cher que Paris",
+      "opportunites_travail": "Moyennes selon secteur",
+      "facilite_visa_note_1_10": 6,
+      "accueil_etudiants_internationaux": "Bon dans grandes villes universitaires",
+      "systeme_sante": "Bon",
+      "vie_culturelle": "Exceptionnelle",
+      "residence_permanente": "Possible apres sejour legal prolonge"
+    },
+    "cons": {
+      "barriere_linguistique": "Italien utile pour integration",
+      "climat_vs_algerie": "Assez proche au sud, plus froid au nord",
+      "racisme_xenophobie_niveau_percu": "Variable",
+      "reconnaissance_diplome_en_algerie": "Generalement bonne",
+      "cout_vie_eleve": true,
+      "eloignement_geographique": "Faible a moyen",
+      "difficultes_administratives": "Permesso di soggiorno et demarches locales"
+    },
+    "note_globale_etudiant_algerien_sur_10": 7.8,
+    "source_name": "Study in Italy, QS, OECD",
+    "source_url": "https://studyinitaly.esteri.it",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["facilite_visa_note_1_10", "racisme_xenophobie_niveau_percu", "note_globale_etudiant_algerien_sur_10"],
+      "note": "Composante subjective incluse."
+    }
+  },
+  {
+    "id": "pc_006",
+    "pays": "Espagne",
+    "pros": {
+      "qualite_education_classement_mondial": "Bonnes universites (Barcelona, UAM, etc.)",
+      "cout_vie_vs_alger": "Plus eleve mais souvent plus bas que France",
+      "opportunites_travail": "Moyennes a bonnes selon region/secteur",
+      "facilite_visa_note_1_10": 6,
+      "accueil_etudiants_internationaux": "Bon",
+      "systeme_sante": "Bon",
+      "vie_culturelle": "Tres riche",
+      "residence_permanente": "Possible selon parcours legal"
+    },
+    "cons": {
+      "barriere_linguistique": "Espagnol utile voire necessaire",
+      "climat_vs_algerie": "Plutot proche dans plusieurs regions",
+      "racisme_xenophobie_niveau_percu": "Variable",
+      "reconnaissance_diplome_en_algerie": "Bonne selon institution",
+      "cout_vie_eleve": true,
+      "eloignement_geographique": "Faible a moyen",
+      "difficultes_administratives": "Visa/renouvellement titre sejour"
+    },
+    "note_globale_etudiant_algerien_sur_10": 7.9,
+    "source_name": "Ministerio de Educacion, QS",
+    "source_url": "https://www.educacionfpydeportes.gob.es/en/servicios-al-ciudadano/catalogo/estudiantes/becas-ayudas/para-estudiar.html",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["facilite_visa_note_1_10", "racisme_xenophobie_niveau_percu", "note_globale_etudiant_algerien_sur_10"],
+      "note": "Partie perception non officielle."
+    }
+  },
+  {
+    "id": "pc_007",
+    "pays": "Malaisie",
+    "pros": {
+      "qualite_education_classement_mondial": "Quelques universites bien classees (UM, UPM, USM)",
+      "cout_vie_vs_alger": "Souvent modere",
+      "opportunites_travail": "Limitees pour etudiants internationaux selon regles",
+      "facilite_visa_note_1_10": 7,
+      "accueil_etudiants_internationaux": "Bon via EMGS",
+      "systeme_sante": "Correct",
+      "vie_culturelle": "Dynamique et multiculturelle",
+      "residence_permanente": "Plus difficile"
+    },
+    "cons": {
+      "barriere_linguistique": "Anglais utile, malais avantage",
+      "climat_vs_algerie": "Tropical humide tres different",
+      "racisme_xenophobie_niveau_percu": "Variable",
+      "reconnaissance_diplome_en_algerie": "Variable selon universite",
+      "cout_vie_eleve": false,
+      "eloignement_geographique": "Eleve",
+      "difficultes_administratives": "Procedures EMGS et renouvellements"
+    },
+    "note_globale_etudiant_algerien_sur_10": 7.4,
+    "source_name": "MOHE Malaysia, EMGS, QS",
+    "source_url": "https://visa.educationmalaysia.gov.my/",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["facilite_visa_note_1_10", "racisme_xenophobie_niveau_percu", "note_globale_etudiant_algerien_sur_10"],
+      "note": "Synthese non purement statistique."
+    }
+  },
+  {
+    "id": "pc_008",
+    "pays": "Chine",
+    "pros": {
+      "qualite_education_classement_mondial": "Plusieurs universites top (Tsinghua, Peking, Fudan)",
+      "cout_vie_vs_alger": "Variable selon ville (Beijing/Shanghai plus chers)",
+      "opportunites_travail": "Bonnes dans certains secteurs, mais reglementation specifique",
+      "facilite_visa_note_1_10": 6,
+      "accueil_etudiants_internationaux": "Bon via CSC",
+      "systeme_sante": "Variable selon ville et assurance",
+      "vie_culturelle": "Tres riche",
+      "residence_permanente": "Difficile"
+    },
+    "cons": {
+      "barriere_linguistique": "Mandarin souvent necessaire hors programmes anglophones",
+      "climat_vs_algerie": "Tres variable selon region",
+      "racisme_xenophobie_niveau_percu": "Variable",
+      "reconnaissance_diplome_en_algerie": "Variable selon etablissement et domaine",
+      "cout_vie_eleve": true,
+      "eloignement_geographique": "Tres eleve",
+      "difficultes_administratives": "Formalites visa et enregistrement residence"
+    },
+    "note_globale_etudiant_algerien_sur_10": 7.3,
+    "source_name": "CSC, QS, OECD",
+    "source_url": "http://www.campuschina.org",
+    "retrieved_at": "04/04/2026",
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": ["facilite_visa_note_1_10", "racisme_xenophobie_niveau_percu", "note_globale_etudiant_algerien_sur_10"],
+      "note": "Beaucoup d elements sont contextuels."
+    }
+  }
+]

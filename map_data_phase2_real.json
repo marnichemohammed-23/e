@@ -1,0 +1,422 @@
+[
+  {
+    "wilaya": "Alger",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Oran",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Constantine",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Annaba",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Blida",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Setif",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Tizi Ouzou",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Bejaia",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Tlemcen",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Mostaganem",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Skikda",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Medea",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Bordj Bou Arreridj",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Batna",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Biskra",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Djelfa",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Sidi Bel Abbes",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Mascara",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Chlef",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Relizane",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Bouira",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Boumerdes",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "El Tarf",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Guelma",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Souk Ahras",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Jijel",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Mila",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Khenchela",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Tebessa",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  },
+  {
+    "wilaya": "Saida",
+    "latitude": null,
+    "longitude": null,
+    "agences": [],
+    "verification": {
+      "is_100_percent_sure": false,
+      "unsure_fields": [
+        "wilaya_centroid",
+        "agences"
+      ],
+      "note": "Aucune agence retournee par la recherche Places."
+    }
+  }
+]
